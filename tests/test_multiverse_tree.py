@@ -15,7 +15,7 @@ class TestMultiverseTree(unittest.TestCase):
             raw = fh.read()
         root = ET.fromstring(raw)
         self.assertTrue(root.tag.endswith("svg"))
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1100 1040")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 720")
         self.assertEqual(root.attrib.get("width"), "100%")
         self.assertIn("background:transparent", root.attrib.get("style", ""))
         self.assertIn("<mask", raw.lower())
