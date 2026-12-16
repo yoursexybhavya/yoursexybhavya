@@ -15,7 +15,7 @@ class TestBannerSvg(unittest.TestCase):
         low = raw.lower()
         self.assertNotIn("<script", low)
         self.assertNotIn("<foreignobject", low)
-        for token in ("fly0", "fly3", "waver", "wavew", ".d144{animation-delay:2.880s,6.880s}"):
+        for token in ("fly0", "fly3", "waver", "wavew", "translate:-1.5px -5.5px", ".d144{animation-delay:2.880s,6.880s}"):
             self.assertIn(token, low)
         self.assertIn("#1d761c", low)
 
