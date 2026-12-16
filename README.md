@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yoursexybhavya?tab=repositories" title="Multiverse Timeline Collector — Curated Repositories"><img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-collector.svg" width="100%" alt="Multiverse Timeline Collector" /></a>
+  <a href="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-tree.svg" title="Multiverse Tree"><img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-tree.svg" width="100%" alt="Multiverse Tree" /></a>
 </p>
 
 <p align="center">
