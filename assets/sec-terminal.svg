@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 28" width="100%" role="img" aria-label="TERMINAL">
+  <defs>
+    <linearGradient id="lGrad" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="345" y2="0">
+      <stop offset="0%" stop-color="#1D761C" stop-opacity="0" />
+      <stop offset="100%" stop-color="#1D761C" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="rGrad" gradientUnits="userSpaceOnUse" x1="535" y1="0" x2="860" y2="0">
+      <stop offset="0%" stop-color="#1D761C" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1D761C" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="14" x2="345" y2="14" stroke="url(#lGrad)" stroke-width="1.2" />
+  <rect x="355" y="4" width="170" height="20" rx="10" fill="#07120a" stroke="#1D761C" stroke-opacity="0.7" stroke-width="1" />
+  <circle cx="371" cy="14" r="2.6" fill="#4ade80" />
+  <text x="444" y="18" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="2.2" fill="#DBD8CC">TERMINAL</text>
+  <line x1="535" y1="14" x2="860" y2="14" stroke="url(#rGrad)" stroke-width="1.2" />
+</svg>
