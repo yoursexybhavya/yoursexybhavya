@@ -11,20 +11,25 @@ README_PATH = os.path.join(ROOT, "README.md")
 class TestMultiverseTree(unittest.TestCase):
     def test_valid_svg_and_dimensions(self):
         self.assertTrue(os.path.exists(SVG_PATH))
-        raw = open(SVG_PATH, encoding="utf-8").read()
+        with open(SVG_PATH, encoding="utf-8") as fh:
+            raw = fh.read()
         root = ET.fromstring(raw)
         self.assertTrue(root.tag.endswith("svg"))
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 720")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1100 1040")
         self.assertEqual(root.attrib.get("width"), "100%")
+        self.assertIn("background:transparent", root.attrib.get("style", ""))
+        self.assertIn("<mask", raw.lower())
 
     def test_camo_safe_no_scripts_or_foreign_objects(self):
-        raw = open(SVG_PATH, encoding="utf-8").read().lower()
+        with open(SVG_PATH, encoding="utf-8") as fh:
+            raw = fh.read().lower()
         self.assertNotIn("<script", raw)
         self.assertNotIn("<foreignobject", raw)
         self.assertNotIn("javascript:", raw)
 
     def test_reference_palette_no_orange(self):
-        raw = open(SVG_PATH, encoding="utf-8").read().lower()
+        with open(SVG_PATH, encoding="utf-8") as fh:
+            raw = fh.read().lower()
         # Confirm strictly no orange/gold hues from the rejected collector card
         for forbidden in ("#b07d37", "#fbbf24", "#f4641b", "#f9a41a", "#d24c29"):
             self.assertNotIn(forbidden, raw)
@@ -32,7 +37,8 @@ class TestMultiverseTree(unittest.TestCase):
             self.assertIn(required, raw)
 
     def test_readme_places_tree_under_social_links(self):
-        readme = open(README_PATH, encoding="utf-8").read()
+        with open(README_PATH, encoding="utf-8") as fh:
+            readme = fh.read()
         self.assertIn("assets/multiverse-tree.svg", readme)
         self.assertNotIn("assets/multiverse-collector.svg", readme)
         idx_social = readme.index("PROFILE%20VIEWS") if "PROFILE%20VIEWS" in readme else readme.index("label=VIEWS")
