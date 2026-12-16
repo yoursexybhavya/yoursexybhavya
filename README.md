@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14080a,45:561a17,80:d24c29,100:f4641b&height=220&section=header&text=Hi!%20I'm%20Bhavya%20%E2%9A%A1&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%2FML%20Explorer%20%E2%80%A2%20Builder&descSize=18&descAlignY=64&fontSize=42&fontColor=fff7ed&animation=fadeIn&fontAlignY=38" width="100%" alt="Bhavya Jangid Banner" />
+  <a href="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/yoursexybhavya-banner.svg" title="yoursexybhavya — interactive pixel-grid banner">
+    <img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/yoursexybhavya-banner.svg" width="100%" alt="yoursexybhavya animated pixel-grid banner" />
+  </a>
 </p>
 
 <p align="center">
