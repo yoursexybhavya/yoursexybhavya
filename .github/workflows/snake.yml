@@ -1,4 +1,4 @@
-name: Solar Ember Profile Generative Suite
+name: Doomsday Profile Generative Suite
 
 on:
   schedule:
@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   generate:
-    name: Generate Pixel Cat Companion & Solar Ember Snake
+    name: Generate Pixel Cat Companion & Doomsday Snake
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -34,17 +34,21 @@ jobs:
           timezone-offset-minutes: "330"
           display-name: "Bhavya"
           pet-name: "Blaze"
-          accent-color: "#f4641b"
+          accent-color: "#22c55e"
           contact-line: "github.com/yoursexybhavya"
           output-dir: "dist"
 
-      - name: Generate Solar Ember Contribution Snake (Platane/snk)
+      - name: Generate Doomsday Contribution Snake (Platane/snk)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist_snake/github-contribution-grid-snake.svg
-            dist_snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#f9a41a&color_dots=#180b0d,#4a1812,#8a2b19,#d24c29,#f4641b
+            dist_snake/github-contribution-grid-snake.svg?palette=github-light&color_snake=#1d761c&color_dots=#ebedf0,#bbf7d0,#4ade80,#16a34a,#14532d
+            dist_snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#4ade80&color_dots=#0b140d,#133018,#1d761c,#22c55e,#86efac
+
+      - name: Add Doomsday Emerald Glow to Snake
+        run: |
+          sed -i 's/\.s{shape-rendering:geometricPrecision;/.s{shape-rendering:geometricPrecision;filter:drop-shadow(0 0 3px #4ade80);/g' dist_snake/github-contribution-grid-snake-dark.svg
 
       - name: Push Contribution Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
