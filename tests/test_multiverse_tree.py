@@ -28,7 +28,7 @@ class TestMultiverseTree(unittest.TestCase):
         # Confirm strictly no orange/gold hues from the rejected collector card
         for forbidden in ("#b07d37", "#fbbf24", "#f4641b", "#f9a41a", "#d24c29"):
             self.assertNotIn(forbidden, raw)
-        for required in ("#007830", "#006078", "#009090", "#d4f8a7", "#baf6c3"):
+        for required in ("#007830", "#004860", "#007878", "#009090", "#d4f8a7", "#baf6c3", "#7e76c4", "#c7b8f5"):
             self.assertIn(required, raw)
 
     def test_readme_places_tree_under_social_links(self):
