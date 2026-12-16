@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "owner": "yoursexybhavya",
+    "synced_at": "2026-12-16"
+  },
+  "yoursexybhavya/campus-room-finder": {
+    "description": "Interactive 3D Digital Twin & Turn-by-Turn Indoor Wayfinding System for JIET Jodhpur Campus (UNIPATH by 4 Musketeers)",
+    "forks_count": 0,
+    "html_url": "https://github.com/yoursexybhavya/campus-room-finder",
+    "language": "TypeScript",
+    "name": "campus-room-finder",
+    "pushed_at": "2026-10-12T11:46:06Z",
+    "stargazers_count": 1,
+    "updated_at": "2026-10-24T05:34:38Z"
+  },
+  "yoursexybhavya/google-photos-desktop-clone": {
+    "description": "FOTOSK \u2014 Local-first macOS photo & video library for external drives with on-device face clustering, 3D satellite Places globe, and semantic search",
+    "forks_count": 0,
+    "html_url": "https://github.com/yoursexybhavya/google-photos-desktop-clone",
+    "language": "TypeScript",
+    "name": "google-photos-desktop-clone",
+    "pushed_at": "2026-12-15T11:58:27Z",
+    "stargazers_count": 0,
+    "updated_at": "2026-12-15T01:24:18Z"
+  },
+  "yoursexybhavya/smriti-sathi": {
+    "description": "AI-Based Cognitive Gaming and Memory Assistance Platform for Dementia Patients (SIH26003)",
+    "forks_count": 0,
+    "html_url": "https://github.com/yoursexybhavya/smriti-sathi",
+    "language": "TypeScript",
+    "name": "smriti-sathi",
+    "pushed_at": "2026-10-25T11:42:28Z",
+    "stargazers_count": 1,
+    "updated_at": "2026-10-25T11:42:31Z"
+  }
+}

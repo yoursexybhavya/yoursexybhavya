@@ -1,0 +1,24 @@
+{
+  "owner": "yoursexybhavya",
+  "title": "MULTIVERSE TIMELINE COLLECTOR",
+  "repositories": [
+    {
+      "name": "smriti-sathi",
+      "strand": 1,
+      "tag": "SIH26003",
+      "summary": "AI cognitive gaming & memory aid for dementia care"
+    },
+    {
+      "name": "google-photos-desktop-clone",
+      "strand": 2,
+      "tag": "FOTOSK",
+      "summary": "Local-first macOS media library & 3D Places globe"
+    },
+    {
+      "name": "campus-room-finder",
+      "strand": 3,
+      "tag": "UNIPATH",
+      "summary": "3D digital twin & indoor campus wayfinding"
+    }
+  ]
+}

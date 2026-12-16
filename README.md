@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/yoursexybhavya?tab=repositories" title="Multiverse Timeline Collector — Curated Repositories"><img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-collector.svg" width="100%" alt="Multiverse Timeline Collector" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/PROTOCOL-DOOMSDAY-1D761C?style=for-the-badge&labelColor=050606" alt="Doomsday Protocol" />&nbsp;<img src="https://img.shields.io/badge/2026_TRACK-B.TECH_CS_(AI_%26_ML)-14532D?style=for-the-badge&labelColor=050606" alt="2026 Track" />&nbsp;<img src="https://img.shields.io/badge/BASE-JODHPUR_%2F_LATVERIA-585855?style=for-the-badge&labelColor=050606" alt="Base Location" />
 </p>
 
