@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 92" width="100%" role="img" aria-label="Dev Transmission Quote">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050606" />
+      <stop offset="100%" stop-color="#0c180f" />
+    </linearGradient>
+    <linearGradient id="qBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D761C" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#B07D37" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="876" height="88" rx="12" fill="url(#qBg)" stroke="url(#qBorder)" stroke-width="1.5" />
+  <rect x="18" y="18" width="4" height="56" rx="2" fill="#4ade80" />
+  <text x="440" y="38" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Segoe UI', sans-serif" font-size="16" font-style="italic" font-weight="500" fill="#86efac">
+    <tspan x="440" dy="0">&quot;Code is like humor. When you have to explain it, it&#x27;s bad.&quot;</tspan>
+  </text>
+  <text x="842" y="78" text-anchor="end" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="13.5" font-weight="600" fill="#B07D37">— Cory House</text>
+</svg>

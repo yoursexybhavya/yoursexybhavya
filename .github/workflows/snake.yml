@@ -38,17 +38,22 @@ jobs:
           contact-line: "github.com/yoursexybhavya"
           output-dir: "dist"
 
+      - name: Fix Pet Footer Font Size for Non-Clipped Display
+        run: |
+          sed -i 's/font-size="12" fill="#8b949e">state:/font-size="9.8" fill="#8b949e">state:/g' dist/pet.svg dist/pet-light.svg || true
+
       - name: Generate Doomsday Contribution Snake (Platane/snk)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist_snake/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#4ade80&color_dots=#0b140d,#133018,#1d761c,#22c55e,#86efac
-            dist_snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#4ade80&color_dots=#0b140d,#133018,#1d761c,#22c55e,#86efac
+            dist_snake/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#4ade80&color_dots=#112316,#14401d,#1d761c,#22c55e,#86efac
+            dist_snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#4ade80&color_dots=#112316,#14401d,#1d761c,#22c55e,#86efac
 
       - name: Upgrade Contribution Snake to Pixel-Art Doomsday Viper
         run: |
           python3 .github/scripts/upgrade_snake.py dist_snake/github-contribution-grid-snake-dark.svg dist_snake/github-contribution-grid-snake.svg
+          python3 .github/scripts/update_quote.py
 
       - name: Push Contribution Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
