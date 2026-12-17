@@ -1,40 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 148" width="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="LINKEDIN · BHAVYA JANGID" style="display:block;isolation:isolate;background:transparent">
-<defs><linearGradient id="linkedin-border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e"/><stop offset="1" stop-color="#009090"/></linearGradient>
-<linearGradient id="linkedin-rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e" stop-opacity=".36"/><stop offset=".5" stop-color="#009090" stop-opacity=".8"/><stop offset="1" stop-color="#009090" stop-opacity=".35"/></linearGradient>
-<radialGradient id="linkedin-aura"><stop stop-color="#34eb7e" stop-opacity=".20"/><stop offset="1" stop-color="#34eb7e" stop-opacity="0"/></radialGradient>
-<linearGradient id="linkedin-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243137" stop-opacity=".78"/><stop offset="1" stop-color="#11191f" stop-opacity=".78"/></linearGradient>
-<filter id="linkedin-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter>
-<linearGradient id="linkedin-tendril-fade" gradientUnits="userSpaceOnUse" x1="138" y1="0" x2="138" y2="30"><stop offset="0%" stop-color="#34eb7e" stop-opacity="0"/><stop offset="55%" stop-color="#34eb7e" stop-opacity=".85"/><stop offset="100%" stop-color="#34eb7e" stop-opacity="1"/></linearGradient></defs>
-<style><![CDATA[
-.railglow{animation:railPulse 4.8s ease-in-out infinite} .glassGlow{animation:glassPulse 6s ease-in-out infinite}
-@keyframes railPulse{0%,100%{opacity:.48}50%{opacity:1}} @keyframes glassPulse{0%,100%{opacity:.54}50%{opacity:.88}}
-@media(prefers-reduced-motion:reduce){.railglow,.glassGlow{animation:none!important;opacity:.75}}
-]]></style>
-<ellipse cx="138" cy="83" rx="121.44" ry="53" fill="url(#linkedin-aura)" opacity=".6"/>
-<!-- One flowing central root tendril and a single asymmetrical side-shoot; no umbrella loops -->
-<path d="M138 0 C144 13 133 27 140 39 C143 45 139 49 138 52.5" fill="none" stroke="url(#linkedin-tendril-fade)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M138 0 C144 13 133 27 140 39 C143 45 139 49 138 52.5" fill="none" stroke="url(#linkedin-tendril-fade)" stroke-width="4.5" opacity=".32" filter="url(#linkedin-glow)"/>
-<path d="M137 18 C126 23 121 31 113 37 C108 41 106 45 104 48" fill="none" stroke="url(#linkedin-rail)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
-<!-- curved bottom cosmic filaments -->
-<g fill="none" stroke="url(#linkedin-rail)" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
- <path d="M138 111 C131 120 145 128 138 144" stroke-width="1.25"/>
- <path d="M115 111 C108 120 122 130 119 142" stroke-width=".95"/>
- <path d="M161 111 C168 120 154 130 157 142" stroke-width=".95"/>
-</g>
-<circle cx="138" cy="141" r="1.55" fill="#34eb7e" opacity=".75" class="glassGlow"/>
-<!-- rail continues at y=82; paired edge beads visibly bridge neighboring modules -->
-<path d="M0 82H276" fill="none" stroke="#34eb7e" stroke-width="1.2" opacity=".42"/>
-<path d="M0 82H276" fill="none" stroke="url(#linkedin-rail)" stroke-width="1.35" class="railglow"/>
-<path d="M0 82H276" fill="none" stroke="url(#linkedin-rail)" stroke-width="4" opacity=".45" filter="url(#linkedin-glow)"/>
-<circle cx="3" cy="82" r="3.2" fill="#34eb7e" opacity=".18" filter="url(#linkedin-glow)"/><circle cx="3" cy="82" r="1.45" fill="#34eb7e" opacity=".9" class="railglow"/>
-<circle cx="273" cy="82" r="3.2" fill="#009090" opacity=".18" filter="url(#linkedin-glow)"/><circle cx="273" cy="82" r="1.45" fill="#009090" opacity=".9" class="railglow"/>
-<rect x="12" y="52.5" width="252" height="59" rx="28" fill="#1b292d" fill-opacity=".74" stroke="#34eb7e" stroke-opacity=".58" stroke-width="1.15"/>
-<rect x="12" y="52.5" width="252" height="59" rx="28" fill="none" stroke="url(#linkedin-border)" stroke-width="1.15"/>
-<circle cx="138" cy="52.5" r="2.4" fill="#34eb7e" stroke="#009090" stroke-width=".7" filter="url(#linkedin-glow)" class="glassGlow"/>
-<rect x="13.5" y="54" width="249" height="56" rx="26.5" fill="none" stroke="#e9ffff" stroke-opacity=".14" stroke-width=".7"/>
-<path d="M39 54H138" fill="none" stroke="url(#linkedin-border)" stroke-width="1.2" opacity=".7"/>
-<g transform="translate(27 65)" fill="none" stroke="#e8f2f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="21" height="21" rx="4.8"/><path d="M5.6 9.1v7.2M5.6 6.2v.35M9.4 16.3V9.1m0 3.15c0-2.05 1.15-3.35 3.2-3.35s3.2 1.3 3.2 3.35v4.05"/></g>
-<path d="M58 67V97" stroke="#d9eeee" stroke-opacity=".25" stroke-width=".8"/>
-<text x="66" y="86" fill="#e8f1f1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.2" font-weight="500" letter-spacing=".48" textLength="174" lengthAdjust="spacingAndGlyphs">LINKEDIN · BHAVYA JANGID</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 128" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;isolation:isolate;background:transparent" role="img" aria-label="LINKEDIN · BHAVYA JANGID">
+ <defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d181b"/><stop offset=".5" stop-color="#07100e"/><stop offset="1" stop-color="#0b1517"/></linearGradient>
+  <linearGradient id="vein" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".56" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="crownFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".32" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="crownMask"><rect width="276" height="50" fill="url(#crownFade)"/></mask>
+  <clipPath id="crownClip"><rect x="0" y="0" width="276" height="49"/></clipPath>
+  <filter id="aura" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="iconGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g opacity=".48" filter="url(#aura)"><path d="M17 38 H259 V105 H17Z" fill="none" stroke="url(#rim)" stroke-width="5"/></g>
+ <a href="https://www.linkedin.com/in/bhavya-jangid-329371362/" aria-label="LINKEDIN BHAVYA JANGID">
+  <polygon points="10,44 20,34 256,34 266,44 266,98 256,108 20,108 10,98" fill="url(#plate)" stroke="url(#rim)" stroke-width="1.4"/>
+  <polygon points="14,46 22,38 254,38 262,46 262,96 254,104 22,104 14,96" fill="none" stroke="#8de6c2" stroke-opacity=".36" stroke-width=".8"/>
+  <path d="M24 41 H252 M24 101 H252" stroke="#607d78" stroke-opacity=".34" stroke-width=".65"/>
+  <path d="M20 49 V43 L25 38 M256 49 V43 L251 38 M20 93 V99 L25 104 M256 93 V99 L251 104" fill="none" stroke="url(#rim)" stroke-width="1.2" opacity=".8"/>
+  <path d="M124.0 35 l5 4 h18 l5-4 M124.0 107 l5-4 h18 l5 4" fill="none" stroke="#8ea9a0" stroke-opacity=".56" stroke-width=".8"/>
+  <g mask="url(#crownMask)"><g clip-path="url(#crownClip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#010506" opacity=".98"><path d="M263 2 Q246 9 231 15 Q213 24 196 25 Q177 26 161 31 Q142 37 124 36 Q101 35 84 40 Q62 45 39 43 Q26 42 16 46" stroke-width="3.1"/><path d="M231 15 Q228 8 232 3 M196 25 Q184 18 174 16 Q163 14 152 18 M124 36 Q112 29 100 27 Q90 25 82 19" stroke-width="1.9"/><path d="M214 24 Q207 33 208 40 M160 31 Q154 39 151 47 M84 40 Q75 34 65 33 Q54 32 47 35" stroke-width="1.5"/></g>
+      <g stroke="#051c12" opacity=".94" stroke-width="1.15"><path d="M263 3 Q243 12 228 19 Q207 28 188 29 Q169 30 150 36 Q131 41 111 40 Q89 39 68 45 Q45 49 21 47"/><path d="M198 28 Q187 20 176 19 M128 39 Q116 32 105 31 M70 44 Q61 39 51 39"/><path d="M235 17 Q233 9 238 4 M158 35 Q151 42 150 48 M88 41 Q84 33 78 29"/></g>
+      <g stroke="url(#vein)" stroke-width=".9" opacity=".95" class="veinFlow"><path d="M257 5 Q236 14 220 21 Q201 29 182 30 Q164 31 144 37 Q125 42 105 42 Q83 41 61 47 Q40 50 19 48" stroke-width=".9"/></g>
+     </g></g>
+  <path d="M23 35 H253" fill="none" stroke="url(#rim)" stroke-width="1.25" opacity=".8"/>
+  <g filter="url(#iconGlow)" transform="translate(-8 0)"><rect x="29" y="66" width="27" height="27" rx="5" fill="none" stroke="url(#iconGrad)" stroke-width="2.6"/><text x="42.5" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="16" fill="#baffdf">in</text></g>
+  <path d="M56 62 V94" stroke="#9ac9ba" stroke-opacity=".36" stroke-width=".8"/>
+  <text x="65" y="78" font-family="Arial,Helvetica,sans-serif" font-size="10.6" letter-spacing=".12" text-anchor="start" dominant-baseline="middle" fill="#9cb5af">LINKEDIN · <tspan fill="#effff8" font-weight="600">BHAVYA JANGID</tspan></text>
+ </a>
+ <ellipse cx="138.0" cy="109" rx="88" ry="4" fill="#010506" opacity=".36" filter="url(#aura)"/>
+ <style>@keyframes veinpulse {to {stroke-dashoffset:-90}} .veinFlow {stroke-dasharray:10 46;animation:veinpulse 7s linear infinite}</style>
 </svg>

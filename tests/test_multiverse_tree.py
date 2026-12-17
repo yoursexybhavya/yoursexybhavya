@@ -48,10 +48,10 @@ class TestMultiverseTree(unittest.TestCase):
         self.assertNotIn("PROTOCOL-DOOMSDAY", readme)
         idx_tree = readme.index("assets/multiverse-tree.svg")
         expected_contacts = [
-            ("contact-linkedin.svg", "0 0 276 148"),
-            ("contact-instagram.svg", "0 0 300 148"),
-            ("contact-email.svg", "0 0 420 148"),
-            ("contact-views.svg", "0 0 204 148"),
+            ("contact-linkedin.svg", "0 0 276 128"),
+            ("contact-instagram.svg", "0 0 300 128"),
+            ("contact-email.svg", "0 0 420 128"),
+            ("contact-views.svg", "0 0 204 128"),
         ]
         prev_idx = idx_tree
         for filename, expected_vb in expected_contacts:

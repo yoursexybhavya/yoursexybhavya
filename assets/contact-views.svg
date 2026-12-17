@@ -1,40 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 148" width="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="VIEWS · 216" style="display:block;isolation:isolate;background:transparent">
-<defs><linearGradient id="views-border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d8df1"/><stop offset="1" stop-color="#34eb7e"/></linearGradient>
-<linearGradient id="views-rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d8df1" stop-opacity=".36"/><stop offset=".5" stop-color="#34eb7e" stop-opacity=".8"/><stop offset="1" stop-color="#34eb7e" stop-opacity=".35"/></linearGradient>
-<radialGradient id="views-aura"><stop stop-color="#9d8df1" stop-opacity=".20"/><stop offset="1" stop-color="#9d8df1" stop-opacity="0"/></radialGradient>
-<linearGradient id="views-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243137" stop-opacity=".78"/><stop offset="1" stop-color="#11191f" stop-opacity=".78"/></linearGradient>
-<filter id="views-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter>
-<linearGradient id="views-tendril-fade" gradientUnits="userSpaceOnUse" x1="102" y1="0" x2="102" y2="30"><stop offset="0%" stop-color="#9d8df1" stop-opacity="0"/><stop offset="55%" stop-color="#9d8df1" stop-opacity=".85"/><stop offset="100%" stop-color="#9d8df1" stop-opacity="1"/></linearGradient></defs>
-<style><![CDATA[
-.railglow{animation:railPulse 4.8s ease-in-out infinite} .glassGlow{animation:glassPulse 6s ease-in-out infinite}
-@keyframes railPulse{0%,100%{opacity:.48}50%{opacity:1}} @keyframes glassPulse{0%,100%{opacity:.54}50%{opacity:.88}}
-@media(prefers-reduced-motion:reduce){.railglow,.glassGlow{animation:none!important;opacity:.75}}
-]]></style>
-<ellipse cx="102" cy="83" rx="89.76" ry="53" fill="url(#views-aura)" opacity=".6"/>
-<!-- One flowing central root tendril and a single asymmetrical side-shoot; no umbrella loops -->
-<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-tendril-fade)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-tendril-fade)" stroke-width="4.5" opacity=".32" filter="url(#views-glow)"/>
-<path d="M101 18 C90 23 85 31 77 37 C72 41 70 45 68 48" fill="none" stroke="url(#views-rail)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
-<!-- curved bottom cosmic filaments -->
-<g fill="none" stroke="url(#views-rail)" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
- <path d="M102 111 C95 120 109 128 102 144" stroke-width="1.25"/>
- <path d="M79 111 C72 120 86 130 83 142" stroke-width=".95"/>
- <path d="M125 111 C132 120 118 130 121 142" stroke-width=".95"/>
-</g>
-<circle cx="102" cy="141" r="1.55" fill="#9d8df1" opacity=".75" class="glassGlow"/>
-<!-- rail continues at y=82; paired edge beads visibly bridge neighboring modules -->
-<path d="M0 82H204" fill="none" stroke="#9d8df1" stroke-width="1.2" opacity=".42"/>
-<path d="M0 82H204" fill="none" stroke="url(#views-rail)" stroke-width="1.35" class="railglow"/>
-<path d="M0 82H204" fill="none" stroke="url(#views-rail)" stroke-width="4" opacity=".45" filter="url(#views-glow)"/>
-<circle cx="3" cy="82" r="3.2" fill="#9d8df1" opacity=".18" filter="url(#views-glow)"/><circle cx="3" cy="82" r="1.45" fill="#9d8df1" opacity=".9" class="railglow"/>
-<circle cx="201" cy="82" r="3.2" fill="#34eb7e" opacity=".18" filter="url(#views-glow)"/><circle cx="201" cy="82" r="1.45" fill="#34eb7e" opacity=".9" class="railglow"/>
-<rect x="12" y="52.5" width="180" height="59" rx="28" fill="#1b292d" fill-opacity=".74" stroke="#9d8df1" stroke-opacity=".58" stroke-width="1.15"/>
-<rect x="12" y="52.5" width="180" height="59" rx="28" fill="none" stroke="url(#views-border)" stroke-width="1.15"/>
-<circle cx="102" cy="52.5" r="2.4" fill="#9d8df1" stroke="#34eb7e" stroke-width=".7" filter="url(#views-glow)" class="glassGlow"/>
-<rect x="13.5" y="54" width="177" height="56" rx="26.5" fill="none" stroke="#e9ffff" stroke-opacity=".14" stroke-width=".7"/>
-<path d="M39 54H102" fill="none" stroke="url(#views-border)" stroke-width="1.2" opacity=".7"/>
-<g transform="translate(23 69)" fill="none" stroke="#e8f2f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M0 7Q10.5-3 21 7Q10.5 17 0 7Z"/><circle cx="10.5" cy="7" r="3.1"/></g>
-<path d="M58 67V97" stroke="#d9eeee" stroke-opacity=".25" stroke-width=".8"/>
-<text x="66" y="86" fill="#e8f1f1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.2" font-weight="500" letter-spacing=".48" textLength="90" lengthAdjust="spacingAndGlyphs">VIEWS · 216</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 128" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;isolation:isolate;background:transparent" role="img" aria-label="VIEWS · 216">
+ <defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d181b"/><stop offset=".5" stop-color="#07100e"/><stop offset="1" stop-color="#0b1517"/></linearGradient>
+  <linearGradient id="vein" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".56" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="crownFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".32" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="crownMask"><rect width="204" height="50" fill="url(#crownFade)"/></mask>
+  <clipPath id="crownClip"><rect x="0" y="0" width="204" height="49"/></clipPath>
+  <filter id="aura" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="iconGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g opacity=".48" filter="url(#aura)"><path d="M17 38 H187 V105 H17Z" fill="none" stroke="url(#rim)" stroke-width="5"/></g>
+ <a href="https://github.com/" aria-label="VIEWS 216">
+  <polygon points="10,44 20,34 184,34 194,44 194,98 184,108 20,108 10,98" fill="url(#plate)" stroke="url(#rim)" stroke-width="1.4"/>
+  <polygon points="14,46 22,38 182,38 190,46 190,96 182,104 22,104 14,96" fill="none" stroke="#8de6c2" stroke-opacity=".36" stroke-width=".8"/>
+  <path d="M24 41 H180 M24 101 H180" stroke="#607d78" stroke-opacity=".34" stroke-width=".65"/>
+  <path d="M20 49 V43 L25 38 M184 49 V43 L179 38 M20 93 V99 L25 104 M184 93 V99 L179 104" fill="none" stroke="url(#rim)" stroke-width="1.2" opacity=".8"/>
+  <path d="M88.0 35 l5 4 h18 l5-4 M88.0 107 l5-4 h18 l5 4" fill="none" stroke="#8ea9a0" stroke-opacity=".56" stroke-width=".8"/>
+  <g mask="url(#crownMask)"><g clip-path="url(#crownClip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#010506" opacity=".98"><path d="M23 2 Q34 9 42 17 Q51 27 69 29 Q89 31 106 36 Q126 42 144 38 Q163 34 179 39 Q193 43 202 47" stroke-width="3.0"/><path d="M42 17 Q38 25 30 29 Q22 33 14 31 M69 29 Q67 20 70 13 Q73 7 80 3 M106 36 Q98 42 95 47 M144 38 Q153 30 162 27 Q172 24 181 27" stroke-width="1.8"/><path d="M179 39 Q186 32 193 31 Q199 30 204 33 M51 27 Q47 35 40 39" stroke-width="1.35"/></g>
+      <g stroke="#051c12" opacity=".94" stroke-width="1.15"><path d="M24 3 Q36 11 45 19 Q55 29 73 31 Q93 33 110 38 Q130 44 148 40 Q167 36 182 41 Q194 45 203 48"/><path d="M46 19 Q42 27 35 32 Q27 36 18 34 M74 31 Q72 22 76 15 M111 38 Q104 43 101 48 M148 40 Q157 33 166 31 Q176 29 185 32"/><path d="M182 41 Q190 35 197 35 Q202 35 206 38 M56 29 Q51 37 45 41"/></g>
+      <g stroke="url(#vein)" stroke-width=".9" opacity=".95" class="veinFlow"><path d="M27 4 Q39 12 48 21 Q58 30 76 32 Q96 34 113 40 Q133 45 151 41 Q170 38 184 43 Q196 47 203 49" stroke-width=".9"/></g>
+     </g></g>
+  <path d="M23 35 H181" fill="none" stroke="url(#rim)" stroke-width="1.25" opacity=".8"/>
+  <g filter="url(#iconGlow)" transform="translate(-8 0)"><path d="M27 78 Q42 63 58 78 Q42 94 27 78Z" fill="none" stroke="url(#iconGrad)" stroke-width="2.5"/><circle cx="42.5" cy="78" r="5.3" fill="#baffdf"/><circle cx="42.5" cy="78" r="2.2" fill="#07100e"/></g>
+  <path d="M56 62 V94" stroke="#9ac9ba" stroke-opacity=".36" stroke-width=".8"/>
+  <text x="65" y="78" font-family="Arial,Helvetica,sans-serif" font-size="10.6" letter-spacing=".12" text-anchor="start" dominant-baseline="middle" fill="#9cb5af">VIEWS · <tspan fill="#effff8" font-weight="600">216</tspan></text>
+ </a>
+ <ellipse cx="102.0" cy="109" rx="65" ry="4" fill="#010506" opacity=".36" filter="url(#aura)"/>
+ <style>@keyframes veinpulse {to {stroke-dashoffset:-90}} .veinFlow {stroke-dasharray:10 46;animation:veinpulse 7s linear infinite}</style>
 </svg>

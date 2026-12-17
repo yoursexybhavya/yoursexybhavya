@@ -1,40 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="EMAIL · KRISHNAJANGID6781@GMAIL.COM" style="display:block;isolation:isolate;background:transparent">
-<defs><linearGradient id="email-border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
-<linearGradient id="email-rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#009090" stop-opacity=".36"/><stop offset=".5" stop-color="#9d8df1" stop-opacity=".8"/><stop offset="1" stop-color="#9d8df1" stop-opacity=".35"/></linearGradient>
-<radialGradient id="email-aura"><stop stop-color="#009090" stop-opacity=".20"/><stop offset="1" stop-color="#009090" stop-opacity="0"/></radialGradient>
-<linearGradient id="email-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243137" stop-opacity=".78"/><stop offset="1" stop-color="#11191f" stop-opacity=".78"/></linearGradient>
-<filter id="email-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter>
-<linearGradient id="email-tendril-fade" gradientUnits="userSpaceOnUse" x1="210" y1="0" x2="210" y2="30"><stop offset="0%" stop-color="#009090" stop-opacity="0"/><stop offset="55%" stop-color="#009090" stop-opacity=".85"/><stop offset="100%" stop-color="#009090" stop-opacity="1"/></linearGradient></defs>
-<style><![CDATA[
-.railglow{animation:railPulse 4.8s ease-in-out infinite} .glassGlow{animation:glassPulse 6s ease-in-out infinite}
-@keyframes railPulse{0%,100%{opacity:.48}50%{opacity:1}} @keyframes glassPulse{0%,100%{opacity:.54}50%{opacity:.88}}
-@media(prefers-reduced-motion:reduce){.railglow,.glassGlow{animation:none!important;opacity:.75}}
-]]></style>
-<ellipse cx="210" cy="83" rx="184.8" ry="53" fill="url(#email-aura)" opacity=".6"/>
-<!-- One flowing central root tendril and a single asymmetrical side-shoot; no umbrella loops -->
-<path d="M210 0 C216 13 205 27 212 39 C215 45 211 49 210 52.5" fill="none" stroke="url(#email-tendril-fade)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M210 0 C216 13 205 27 212 39 C215 45 211 49 210 52.5" fill="none" stroke="url(#email-tendril-fade)" stroke-width="4.5" opacity=".32" filter="url(#email-glow)"/>
-<path d="M209 18 C198 23 193 31 185 37 C180 41 178 45 176 48" fill="none" stroke="url(#email-rail)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
-<!-- curved bottom cosmic filaments -->
-<g fill="none" stroke="url(#email-rail)" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
- <path d="M210 111 C203 120 217 128 210 144" stroke-width="1.25"/>
- <path d="M187 111 C180 120 194 130 191 142" stroke-width=".95"/>
- <path d="M233 111 C240 120 226 130 229 142" stroke-width=".95"/>
-</g>
-<circle cx="210" cy="141" r="1.55" fill="#009090" opacity=".75" class="glassGlow"/>
-<!-- rail continues at y=82; paired edge beads visibly bridge neighboring modules -->
-<path d="M0 82H420" fill="none" stroke="#009090" stroke-width="1.2" opacity=".42"/>
-<path d="M0 82H420" fill="none" stroke="url(#email-rail)" stroke-width="1.35" class="railglow"/>
-<path d="M0 82H420" fill="none" stroke="url(#email-rail)" stroke-width="4" opacity=".45" filter="url(#email-glow)"/>
-<circle cx="3" cy="82" r="3.2" fill="#009090" opacity=".18" filter="url(#email-glow)"/><circle cx="3" cy="82" r="1.45" fill="#009090" opacity=".9" class="railglow"/>
-<circle cx="417" cy="82" r="3.2" fill="#9d8df1" opacity=".18" filter="url(#email-glow)"/><circle cx="417" cy="82" r="1.45" fill="#9d8df1" opacity=".9" class="railglow"/>
-<rect x="12" y="52.5" width="396" height="59" rx="28" fill="#1b292d" fill-opacity=".74" stroke="#009090" stroke-opacity=".58" stroke-width="1.15"/>
-<rect x="12" y="52.5" width="396" height="59" rx="28" fill="none" stroke="url(#email-border)" stroke-width="1.15"/>
-<circle cx="210" cy="52.5" r="2.4" fill="#009090" stroke="#9d8df1" stroke-width=".7" filter="url(#email-glow)" class="glassGlow"/>
-<rect x="13.5" y="54" width="393" height="56" rx="26.5" fill="none" stroke="#e9ffff" stroke-opacity=".14" stroke-width=".7"/>
-<path d="M39 54H210" fill="none" stroke="url(#email-border)" stroke-width="1.2" opacity=".7"/>
-<g transform="translate(27 70)" fill="none" stroke="#e8f2f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="22" height="16" rx="2.3"/><path d="m1.5 2 9.5 7.2L20.5 2"/></g>
-<path d="M61 67V97" stroke="#d9eeee" stroke-opacity=".25" stroke-width=".8"/>
-<text x="66" y="86" fill="#e8f1f1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.2" font-weight="500" letter-spacing=".48" textLength="314" lengthAdjust="spacingAndGlyphs">EMAIL · KRISHNAJANGID6781@GMAIL.COM</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 128" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;isolation:isolate;background:transparent" role="img" aria-label="EMAIL · KRISHNAJANGID6781@GMAIL.COM">
+ <defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d181b"/><stop offset=".5" stop-color="#07100e"/><stop offset="1" stop-color="#0b1517"/></linearGradient>
+  <linearGradient id="vein" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".56" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+  <linearGradient id="crownFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".32" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="crownMask"><rect width="420" height="50" fill="url(#crownFade)"/></mask>
+  <clipPath id="crownClip"><rect x="0" y="0" width="420" height="49"/></clipPath>
+  <filter id="aura" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="iconGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g opacity=".48" filter="url(#aura)"><path d="M17 38 H403 V105 H17Z" fill="none" stroke="url(#rim)" stroke-width="5"/></g>
+ <a href="mailto:krishnajangid6781@gmail.com" aria-label="EMAIL KRISHNAJANGID6781@GMAIL.COM">
+  <polygon points="10,44 20,34 400,34 410,44 410,98 400,108 20,108 10,98" fill="url(#plate)" stroke="url(#rim)" stroke-width="1.4"/>
+  <polygon points="14,46 22,38 398,38 406,46 406,96 398,104 22,104 14,96" fill="none" stroke="#8de6c2" stroke-opacity=".36" stroke-width=".8"/>
+  <path d="M24 41 H396 M24 101 H396" stroke="#607d78" stroke-opacity=".34" stroke-width=".65"/>
+  <path d="M20 49 V43 L25 38 M400 49 V43 L395 38 M20 93 V99 L25 104 M400 93 V99 L395 104" fill="none" stroke="url(#rim)" stroke-width="1.2" opacity=".8"/>
+  <path d="M196.0 35 l5 4 h18 l5-4 M196.0 107 l5-4 h18 l5 4" fill="none" stroke="#8ea9a0" stroke-opacity=".56" stroke-width=".8"/>
+  <g mask="url(#crownMask)"><g clip-path="url(#crownClip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#010506" opacity=".98"><path d="M22 3 Q35 10 43 18 Q54 27 72 28 Q91 29 109 34 Q127 40 147 36 Q168 31 188 34 Q213 38 234 30 Q256 22 278 24 Q305 27 329 34 Q356 42 383 40 Q399 39 410 43" stroke-width="3.4"/><path d="M72 28 Q67 20 68 13 Q69 7 76 3 M109 34 Q99 41 92 46 M188 34 Q195 26 204 22 Q215 17 226 19 M278 24 Q286 16 298 13 Q310 10 320 13 M329 34 Q339 28 350 29 Q362 30 370 36" stroke-width="2"/><path d="M43 18 Q38 25 31 27 Q24 29 17 27 M147 36 Q155 43 163 47 M234 30 Q243 36 252 38 M383 40 Q394 34 405 34" stroke-width="1.45"/></g>
+      <g stroke="#051c12" opacity=".94" stroke-width="1.15"><path d="M23 4 Q37 12 46 20 Q57 29 76 30 Q96 31 114 36 Q133 42 152 38 Q174 33 193 36 Q218 40 239 32 Q262 24 285 26 Q311 29 335 36 Q362 44 386 42 Q400 41 411 45"/><path d="M78 30 Q72 22 76 15 M115 36 Q107 42 102 47 M194 36 Q201 28 212 26 M286 26 Q297 18 308 18 M337 36 Q348 31 360 34"/><path d="M47 20 Q40 27 34 30 M151 38 Q157 44 166 47 M239 32 Q246 38 257 40 M386 42 Q397 37 407 38"/></g>
+      <g stroke="url(#vein)" stroke-width=".9" opacity=".95" class="veinFlow"><path d="M25 5 Q40 14 50 22 Q61 30 80 31 Q100 32 118 38 Q137 43 157 39 Q178 35 197 38 Q222 42 243 34 Q266 27 289 28 Q316 31 340 38 Q366 46 390 43" stroke-width=".95"/></g>
+     </g></g>
+  <path d="M23 35 H397" fill="none" stroke="url(#rim)" stroke-width="1.25" opacity=".8"/>
+  <g filter="url(#iconGlow)" transform="translate(-8 0)"><rect x="28" y="68" width="28" height="20" rx="3" fill="#b4ffe0" stroke="url(#iconGrad)" stroke-width="1.6"/><path d="M29.5 70 L42 79.5 L54.5 70" fill="none" stroke="#07100e" stroke-width="2" stroke-linejoin="round"/></g>
+  <path d="M56 62 V94" stroke="#9ac9ba" stroke-opacity=".36" stroke-width=".8"/>
+  <text x="65" y="78" font-family="Arial,Helvetica,sans-serif" font-size="10.6" letter-spacing=".12" text-anchor="start" dominant-baseline="middle" fill="#9cb5af">EMAIL · <tspan fill="#effff8" font-weight="600">KRISHNAJANGID6781@GMAIL.COM</tspan></text>
+ </a>
+ <ellipse cx="210.0" cy="109" rx="134" ry="4" fill="#010506" opacity=".36" filter="url(#aura)"/>
+ <style>@keyframes veinpulse {to {stroke-dashoffset:-90}} .veinFlow {stroke-dasharray:10 46;animation:veinpulse 7s linear infinite}</style>
 </svg>
