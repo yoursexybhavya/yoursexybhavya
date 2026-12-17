@@ -39,16 +39,32 @@ class TestMultiverseTree(unittest.TestCase):
         for required in ("#007830", "#004860", "#007878", "#009090", "#d4f8a7", "#baf6c3", "#7e76c4", "#c7b8f5"):
             self.assertIn(required, raw)
 
-    def test_readme_places_tree_under_social_links(self):
+    def test_readme_places_root_connected_contacts_under_tree(self):
         with open(README_PATH, encoding="utf-8") as fh:
             readme = fh.read()
         self.assertIn("assets/multiverse-tree.svg", readme)
         self.assertNotIn("assets/multiverse-collector.svg", readme)
-        idx_social = readme.index("PROFILE%20VIEWS") if "PROFILE%20VIEWS" in readme else readme.index("label=VIEWS")
+        self.assertNotIn("label=VIEWS", readme)
+        self.assertNotIn("PROTOCOL-DOOMSDAY", readme)
         idx_tree = readme.index("assets/multiverse-tree.svg")
-        idx_proto = readme.index("PROTOCOL-DOOMSDAY")
-        self.assertLess(idx_social, idx_tree)
-        self.assertLess(idx_tree, idx_proto)
+        expected_contacts = [
+            ("contact-linkedin.svg", "0 0 276 148"),
+            ("contact-instagram.svg", "0 0 300 148"),
+            ("contact-email.svg", "0 0 420 148"),
+            ("contact-views.svg", "0 0 204 148"),
+        ]
+        prev_idx = idx_tree
+        for filename, expected_vb in expected_contacts:
+            svg_file = os.path.join(ROOT, "assets", filename)
+            self.assertTrue(os.path.exists(svg_file), f"Missing {filename}")
+            with open(svg_file, encoding="utf-8") as sf:
+                raw = sf.read()
+            root = ET.fromstring(raw)
+            self.assertEqual(root.attrib.get("viewBox"), expected_vb)
+            self.assertNotIn("<script", raw.lower())
+            idx = readme.index(f"assets/{filename}")
+            self.assertGreater(idx, prev_idx)
+            prev_idx = idx
 
 
 if __name__ == "__main__":

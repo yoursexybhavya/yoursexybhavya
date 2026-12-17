@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 148" width="100%" height="148" preserveAspectRatio="xMidYMid meet" role="img" aria-label="EMAIL · KRISHNAJANGID6781@GMAIL.COM" style="display:block;isolation:isolate;background:transparent">
+<defs><linearGradient id="email-border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
+<linearGradient id="email-rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#009090" stop-opacity=".36"/><stop offset=".5" stop-color="#9d8df1" stop-opacity=".8"/><stop offset="1" stop-color="#9d8df1" stop-opacity=".35"/></linearGradient>
+<radialGradient id="email-aura"><stop stop-color="#009090" stop-opacity=".20"/><stop offset="1" stop-color="#009090" stop-opacity="0"/></radialGradient>
+<linearGradient id="email-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243137" stop-opacity=".78"/><stop offset="1" stop-color="#11191f" stop-opacity=".78"/></linearGradient>
+<filter id="email-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter></defs>
+<style><![CDATA[
+.railglow{animation:railPulse 4.8s ease-in-out infinite} .glassGlow{animation:glassPulse 6s ease-in-out infinite}
+@keyframes railPulse{0%,100%{opacity:.48}50%{opacity:1}} @keyframes glassPulse{0%,100%{opacity:.54}50%{opacity:.88}}
+@media(prefers-reduced-motion:reduce){.railglow,.glassGlow{animation:none!important;opacity:.75}}
+]]></style>
+<ellipse cx="210" cy="83" rx="184.8" ry="53" fill="url(#email-aura)" opacity=".6"/>
+<!-- One flowing central root tendril and a single asymmetrical side-shoot; no umbrella loops -->
+<path d="M210 0 C216 13 205 27 212 39 C215 45 211 49 210 52.5" fill="none" stroke="url(#email-rail)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 0 C216 13 205 27 212 39 C215 45 211 49 210 52.5" fill="none" stroke="url(#email-rail)" stroke-width="4.5" opacity=".32" filter="url(#email-glow)"/>
+<path d="M209 18 C198 23 193 31 185 37 C180 41 178 45 176 48" fill="none" stroke="url(#email-rail)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
+<!-- curved bottom cosmic filaments -->
+<g fill="none" stroke="url(#email-rail)" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
+ <path d="M210 111 C203 120 217 128 210 144" stroke-width="1.25"/>
+ <path d="M187 111 C180 120 194 130 191 142" stroke-width=".95"/>
+ <path d="M233 111 C240 120 226 130 229 142" stroke-width=".95"/>
+</g>
+<circle cx="210" cy="141" r="1.55" fill="#009090" opacity=".75" class="glassGlow"/>
+<!-- rail continues at y=82; paired edge beads visibly bridge neighboring modules -->
+<path d="M0 82H420" fill="none" stroke="#009090" stroke-width="1.2" opacity=".42"/>
+<path d="M0 82H420" fill="none" stroke="url(#email-rail)" stroke-width="1.35" class="railglow"/>
+<path d="M0 82H420" fill="none" stroke="url(#email-rail)" stroke-width="4" opacity=".45" filter="url(#email-glow)"/>
+<circle cx="3" cy="82" r="3.2" fill="#009090" opacity=".18" filter="url(#email-glow)"/><circle cx="3" cy="82" r="1.45" fill="#009090" opacity=".9" class="railglow"/>
+<circle cx="417" cy="82" r="3.2" fill="#9d8df1" opacity=".18" filter="url(#email-glow)"/><circle cx="417" cy="82" r="1.45" fill="#9d8df1" opacity=".9" class="railglow"/>
+<rect x="12" y="52.5" width="396" height="59" rx="28" fill="#1b292d" fill-opacity=".74" stroke="#009090" stroke-opacity=".58" stroke-width="1.15"/>
+<rect x="12" y="52.5" width="396" height="59" rx="28" fill="none" stroke="url(#email-border)" stroke-width="1.15"/>
+<circle cx="210" cy="52.5" r="2.4" fill="#009090" stroke="#9d8df1" stroke-width=".7" filter="url(#email-glow)" class="glassGlow"/>
+<rect x="13.5" y="54" width="393" height="56" rx="26.5" fill="none" stroke="#e9ffff" stroke-opacity=".14" stroke-width=".7"/>
+<path d="M39 54H210" fill="none" stroke="url(#email-border)" stroke-width="1.2" opacity=".7"/>
+<g transform="translate(27 70)" fill="none" stroke="#e8f2f1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="22" height="16" rx="2.3"/><path d="m1.5 2 9.5 7.2L20.5 2"/></g>
+<path d="M61 67V97" stroke="#d9eeee" stroke-opacity=".25" stroke-width=".8"/>
+<text x="66" y="86" fill="#e8f1f1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.2" font-weight="500" letter-spacing=".48" textLength="314" lengthAdjust="spacingAndGlyphs">EMAIL · KRISHNAJANGID6781@GMAIL.COM</text>
+
+</svg>
