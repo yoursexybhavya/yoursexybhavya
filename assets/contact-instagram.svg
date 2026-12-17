@@ -1,32 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 128" width="100%" preserveAspectRatio="xMidYMid meet" style="display:block;isolation:isolate;background:transparent" role="img" aria-label="INSTAGRAM · @YOURSEXYBHAVYA">
- <defs>
-  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
-  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d181b"/><stop offset=".5" stop-color="#07100e"/><stop offset="1" stop-color="#0b1517"/></linearGradient>
-  <linearGradient id="vein" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34eb7e"/><stop offset=".48" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
-  <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34eb7e"/><stop offset=".56" stop-color="#009090"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
-  <linearGradient id="crownFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".32" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
-  <mask id="crownMask"><rect width="300" height="50" fill="url(#crownFade)"/></mask>
-  <clipPath id="crownClip"><rect x="0" y="0" width="300" height="49"/></clipPath>
-  <filter id="aura" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
-  <filter id="iconGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- </defs>
- <g opacity=".48" filter="url(#aura)"><path d="M17 38 H283 V105 H17Z" fill="none" stroke="url(#rim)" stroke-width="5"/></g>
- <a href="https://www.instagram.com/yoursexybhavya/" aria-label="INSTAGRAM @YOURSEXYBHAVYA">
-  <polygon points="10,44 20,34 280,34 290,44 290,98 280,108 20,108 10,98" fill="url(#plate)" stroke="url(#rim)" stroke-width="1.4"/>
-  <polygon points="14,46 22,38 278,38 286,46 286,96 278,104 22,104 14,96" fill="none" stroke="#8de6c2" stroke-opacity=".36" stroke-width=".8"/>
-  <path d="M24 41 H276 M24 101 H276" stroke="#607d78" stroke-opacity=".34" stroke-width=".65"/>
-  <path d="M20 49 V43 L25 38 M280 49 V43 L275 38 M20 93 V99 L25 104 M280 93 V99 L275 104" fill="none" stroke="url(#rim)" stroke-width="1.2" opacity=".8"/>
-  <path d="M136.0 35 l5 4 h18 l5-4 M136.0 107 l5-4 h18 l5 4" fill="none" stroke="#8ea9a0" stroke-opacity=".56" stroke-width=".8"/>
-  <g mask="url(#crownMask)"><g clip-path="url(#crownClip)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <g stroke="#010506" opacity=".98"><path d="M91 1 Q98 10 94 17 Q89 24 100 29 Q111 34 129 33 Q146 32 158 38 Q174 46 191 43 Q214 40 230 45 Q255 50 282 44" stroke-width="3.1"/><path d="M96 17 Q81 19 69 25 Q58 31 47 30 Q35 29 25 37 M128 33 Q119 24 117 17 Q115 10 119 4 M157 38 Q166 30 176 27 Q188 23 198 25" stroke-width="1.9"/><path d="M191 43 Q205 34 218 32 Q233 31 245 36 M78 22 Q73 14 75 8 M229 45 Q242 41 251 43" stroke-width="1.45"/></g>
-      <g stroke="#051c12" opacity=".94" stroke-width="1.15"><path d="M93 2 Q101 11 97 18 Q93 24 104 30 Q116 36 134 34 Q151 33 165 40 Q181 47 199 44 Q223 41 246 47 Q263 50 281 45"/><path d="M101 28 Q86 26 73 32 Q60 38 48 34 Q37 31 27 40 M134 34 Q127 26 127 18 M165 40 Q178 32 190 31"/><path d="M215 42 Q226 34 238 35 Q250 35 260 40 M78 31 Q71 22 72 15"/></g>
-      <g stroke="url(#vein)" stroke-width=".9" opacity=".95" class="veinFlow"><path d="M95 3 Q104 12 100 19 Q96 25 108 31 Q121 37 139 35 Q158 34 171 41 Q189 48 207 45 Q232 42 257 48" stroke-width=".9"/></g>
-     </g></g>
-  <path d="M23 35 H277" fill="none" stroke="url(#rim)" stroke-width="1.25" opacity=".8"/>
-  <g filter="url(#iconGlow)" transform="translate(-8 0)"><rect x="31" y="65" width="25" height="25" rx="7" fill="none" stroke="url(#iconGrad)" stroke-width="2.5"/><circle cx="43.5" cy="77.5" r="5.7" fill="none" stroke="#aaffde" stroke-width="2.1"/><circle cx="51.5" cy="70.2" r="1.4" fill="#baffdf"/></g>
-  <path d="M56 62 V94" stroke="#9ac9ba" stroke-opacity=".36" stroke-width=".8"/>
-  <text x="65" y="78" font-family="Arial,Helvetica,sans-serif" font-size="10.6" letter-spacing=".12" text-anchor="start" dominant-baseline="middle" fill="#9cb5af">INSTAGRAM · <tspan fill="#effff8" font-weight="600">@YOURSEXYBHAVYA</tspan></text>
- </a>
- <ellipse cx="150.0" cy="109" rx="96" ry="4" fill="#010506" opacity=".36" filter="url(#aura)"/>
- <style>@keyframes veinpulse {to {stroke-dashoffset:-90}} .veinFlow {stroke-dasharray:10 46;animation:veinpulse 7s linear infinite}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 104" width="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="INSTAGRAM · @YOURSEXYBHAVYA" style="display:block;isolation:isolate;background:transparent">
+<defs>
+  <linearGradient id="armorRim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3c4c50"/><stop offset="42%" stop-color="#1e292c"/><stop offset="100%" stop-color="#10181a"/>
+  </linearGradient>
+  <linearGradient id="armorCatch" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#69848a" stop-opacity=".85"/><stop offset="50%" stop-color="#2e3f44" stop-opacity=".45"/><stop offset="100%" stop-color="#5a7076" stop-opacity=".75"/>
+  </linearGradient>
+  <linearGradient id="obsidianCore" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0b1513"/><stop offset="55%" stop-color="#060d0b"/><stop offset="100%" stop-color="#091214"/>
+  </linearGradient>
+  <linearGradient id="innerEnergy" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34eb7e"/><stop offset="52%" stop-color="#00a68c"/><stop offset="100%" stop-color="#009090"/>
+  </linearGradient>
+  <linearGradient id="veinEM" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34eb7e"/><stop offset="100%" stop-color="#00b87a"/>
+  </linearGradient>
+  <linearGradient id="veinEC" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#34eb7e"/><stop offset="100%" stop-color="#009090"/>
+  </linearGradient>
+  <linearGradient id="veinCV" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#009090"/><stop offset="100%" stop-color="#9d8df1"/>
+  </linearGradient>
+  <linearGradient id="veinVE" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9d8df1"/><stop offset="100%" stop-color="#34eb7e"/>
+  </linearGradient>
+  <linearGradient id="barkCore" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#030a07"/><stop offset="100%" stop-color="#071610"/>
+  </linearGradient>
+  <linearGradient id="barkEdge" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#0f3d28"/><stop offset="100%" stop-color="#194e35"/>
+  </linearGradient>
+  <linearGradient id="topMistFade" x1="0" y1="0" x2="0" y2="8" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#fff" stop-opacity=".88"/><stop offset="100%" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="rootTopMask"><rect x="0" y="0" width="300" height="104" fill="url(#topMistFade)"/></mask>
+  <filter id="glowSoft" x="-35%" y="-50%" width="170%" height="200%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="plateAura" x="-20%" y="-40%" width="140%" height="180%">
+    <feGaussianBlur stdDeviation="4.5"/>
+  </filter>
+</defs>
+<style><![CDATA[
+  .vPulse{animation:vp 5.2s ease-in-out infinite}
+  @keyframes vp{0%,100%{opacity:.62}50%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.vPulse{animation:none!important;opacity:.85}}
+]]></style>
+
+<!-- Ambient under-plate cosmic glow -->
+<polygon points="14,35.5 21.5,28 278.5,28 286,35.5 286,80.5 278.5,88 21.5,88 14,80.5" fill="none" stroke="url(#innerEnergy)" stroke-width="5.5" opacity=".32" filter="url(#plateAura)"/>
+<!-- Ground shadow directly below armor frame (clean dark void, zero dangling roots) -->
+<ellipse cx="150.0" cy="98" rx="114.2" ry="4" fill="#010404" opacity=".65" filter="url(#plateAura)"/>
+
+<!-- Roots sitting BEHIND top bevel shoulders so thick trunks cradle the card -->
+<g mask="url(#rootTopMask)">
+    <path d="M126.2,-2.7 L125.2,-1.6 L124.2,-0.7 L122.9,0.4 L121.4,1.4 L119.7,2.6 L117.8,3.7 L115.8,4.9 L113.6,6.1 L111.2,7.4 L108.6,8.6 L105.9,9.8 L102.9,10.9 L99.9,12.1 L96.6,13.1 L93.2,14.1 L89.7,15.0 L86.0,15.9 L82.2,16.7 L78.2,17.5 L74.1,18.2 L70.0,18.9 L65.6,19.6 L62.6,20.2 L59.7,20.7 L56.9,21.4 L54.2,22.0 L51.5,22.6 L48.9,23.3 L46.4,24.0 L44.0,24.7 L41.6,25.4 L39.4,26.1 L37.2,26.8 L35.1,27.6 L33.1,28.3 L31.1,29.0 L29.3,29.7 L27.5,30.4 L25.8,31.2 L24.2,31.9 L22.6,32.7 L21.2,33.5 L19.8,34.3 L18.5,35.2 L19.3,36.6 L20.6,35.9 L22.0,35.2 L23.5,34.6 L25.1,33.9 L26.7,33.3 L28.4,32.6 L30.1,32.0 L32.0,31.3 L33.9,30.6 L35.9,29.9 L38.0,29.3 L40.1,28.6 L42.4,28.0 L44.7,27.5 L47.1,26.9 L49.6,26.4 L52.2,26.0 L54.9,25.5 L57.6,25.1 L60.4,24.7 L63.3,24.4 L66.3,24.0 L70.6,23.4 L74.9,22.8 L79.0,22.1 L83.1,21.3 L87.0,20.5 L90.8,19.6 L94.4,18.7 L98.0,17.8 L101.4,16.8 L104.6,15.8 L107.7,14.8 L110.7,13.7 L113.5,12.7 L116.2,11.7 L118.6,10.6 L121.0,9.5 L123.1,8.4 L125.1,7.3 L127.0,6.1 L128.6,4.9 L130.1,3.6 L131.4,2.3 Z" fill="url(#barkEdge)" opacity="0.82"/>
+    <path d="M126.5,-2.2 L125.6,-1.1 L124.5,-0.0 L123.3,1.0 L121.8,2.1 L120.1,3.3 L118.2,4.4 L116.2,5.6 L113.9,6.8 L111.5,7.9 L108.9,9.1 L106.1,10.2 L103.1,11.3 L100.0,12.3 L96.7,13.3 L93.3,14.3 L89.7,15.2 L86.0,16.0 L82.2,16.9 L78.2,17.7 L74.1,18.5 L70.0,19.3 L65.7,20.0 L62.7,20.6 L59.8,21.3 L57.0,21.9 L54.3,22.6 L51.6,23.2 L49.0,23.9 L46.5,24.6 L44.1,25.2 L41.8,25.9 L39.5,26.5 L37.3,27.1 L35.2,27.8 L33.1,28.4 L31.2,29.1 L29.3,29.8 L27.5,30.5 L25.8,31.3 L24.2,32.0 L22.7,32.8 L21.2,33.7 L19.9,34.5 L18.6,35.4 L19.4,36.6 L20.7,35.8 L22.0,35.1 L23.5,34.5 L25.0,33.8 L26.6,33.1 L28.3,32.5 L30.1,31.8 L31.9,31.2 L33.8,30.6 L35.8,29.9 L37.9,29.4 L40.1,28.8 L42.4,28.2 L44.7,27.7 L47.2,27.2 L49.7,26.7 L52.3,26.3 L54.9,25.8 L57.7,25.4 L60.5,24.9 L63.4,24.4 L66.3,24.0 L70.7,23.3 L74.9,22.6 L79.0,21.9 L83.0,21.1 L86.9,20.3 L90.7,19.4 L94.4,18.5 L97.9,17.6 L101.3,16.7 L104.6,15.8 L107.7,14.8 L110.7,13.9 L113.5,12.9 L116.2,11.9 L118.7,10.9 L121.1,9.8 L123.3,8.6 L125.3,7.5 L127.2,6.2 L128.8,4.9 L130.3,3.5 L131.5,2.2 Z" fill="url(#barkCore)" opacity="0.98"/>
+    <path d="M129.0,-0.0 L126.6,2.3 L123.4,4.6 L119.6,6.9 L115.0,9.2 L109.7,11.4 L103.8,13.5 L97.3,15.5 L90.2,17.4 L82.6,19.1 L74.5,20.6 L66.0,22.0 L60.1,23.0 L54.6,24.0 L49.3,25.1 L44.4,26.3 L39.8,27.6 L35.5,28.9 L31.6,30.2 L27.9,31.6 L24.6,33.0 L21.6,34.5 L19.0,36.0" fill="none" stroke="url(#veinEC)" stroke-width="1.25" stroke-linecap="round" filter="url(#glowSoft)" class="vPulse"/>
+    <path d="M126.6,1.9 L127.8,3.5 L129.4,5.1 L131.2,6.5 L133.2,7.7 L135.3,8.7 L137.4,9.7 L139.5,10.7 L141.7,11.7 L143.9,12.9 L146.2,14.1 L148.7,15.3 L151.4,16.4 L154.3,17.3 L157.3,18.2 L160.5,18.9 L163.7,19.7 L167.1,20.4 L170.6,21.1 L174.2,21.9 L177.9,22.6 L181.8,23.3 L185.8,24.0 L186.1,22.3 L182.2,21.4 L178.3,20.5 L174.6,19.6 L171.0,18.8 L167.6,18.1 L164.3,17.4 L161.1,16.5 L158.2,15.5 L155.4,14.4 L152.8,13.1 L150.4,11.9 L148.0,10.6 L145.7,9.4 L143.4,8.3 L141.3,7.2 L139.3,6.0 L137.5,4.8 L135.9,3.6 L134.5,2.3 L133.3,1.1 L132.1,-0.2 L131.0,-1.6 Z" fill="url(#barkEdge)" opacity="0.82"/>
+    <path d="M127.1,1.8 L128.4,3.2 L130.0,4.6 L131.6,5.9 L133.5,7.1 L135.4,8.2 L137.4,9.3 L139.5,10.5 L141.7,11.6 L144.0,12.8 L146.4,13.9 L149.0,15.0 L151.7,15.9 L154.5,16.8 L157.5,17.6 L160.6,18.4 L163.8,19.3 L167.1,20.1 L170.6,21.0 L174.2,21.8 L177.9,22.5 L181.8,23.1 L185.9,23.7 L186.1,22.3 L182.1,21.5 L178.3,20.6 L174.6,19.8 L171.0,19.0 L167.6,18.1 L164.4,17.2 L161.2,16.3 L158.3,15.2 L155.5,14.1 L152.8,12.9 L150.3,11.8 L147.9,10.7 L145.5,9.6 L143.4,8.5 L141.3,7.3 L139.4,6.1 L137.7,4.8 L136.2,3.4 L134.7,2.1 L133.4,0.8 L132.1,-0.5 L130.9,-1.8 Z" fill="url(#barkCore)" opacity="0.98"/>
+    <path d="M211.8,1.0 L212.4,2.4 L213.2,3.9 L214.2,5.3 L215.4,6.7 L216.8,8.1 L218.3,9.4 L220.1,10.6 L222.0,11.7 L224.0,12.8 L226.2,13.8 L228.5,14.8 L230.9,15.8 L233.5,16.8 L236.2,17.8 L239.1,18.8 L242.1,19.8 L245.3,20.9 L248.6,21.9 L252.1,22.9 L255.8,23.9 L259.6,24.8 L263.6,25.7 L265.3,26.2 L267.1,26.7 L268.8,27.3 L270.4,27.8 L271.9,28.2 L273.4,28.7 L274.8,29.2 L276.2,29.7 L277.5,30.1 L278.7,30.6 L279.8,31.1 L280.8,31.6 L281.8,32.2 L282.8,32.7 L283.6,33.3 L284.4,33.8 L285.2,34.4 L285.9,35.0 L286.6,35.6 L287.2,36.2 L287.8,36.8 L288.3,37.5 L289.4,36.7 L288.9,35.9 L288.4,35.2 L287.8,34.4 L287.1,33.7 L286.4,33.0 L285.6,32.3 L284.7,31.7 L283.7,31.1 L282.7,30.5 L281.7,30.0 L280.5,29.5 L279.4,29.0 L278.2,28.4 L276.9,27.9 L275.6,27.3 L274.2,26.7 L272.8,26.1 L271.2,25.4 L269.7,24.8 L268.0,24.1 L266.3,23.4 L264.3,22.8 L260.3,21.8 L256.5,20.9 L252.9,19.9 L249.4,19.0 L246.1,18.0 L243.0,17.0 L240.0,16.0 L237.2,15.0 L234.6,14.0 L232.1,12.9 L229.8,11.9 L227.7,10.7 L225.7,9.6 L224.0,8.4 L222.4,7.3 L221.0,6.1 L219.7,4.9 L218.6,3.8 L217.7,2.6 L216.9,1.5 L216.3,0.4 L215.8,-0.7 Z" fill="url(#barkEdge)" opacity="0.82"/>
+    <path d="M212.2,0.9 L212.9,2.2 L213.7,3.6 L214.7,5.0 L215.9,6.3 L217.3,7.6 L218.8,8.8 L220.4,10.0 L222.3,11.1 L224.2,12.3 L226.3,13.4 L228.6,14.5 L231.0,15.5 L233.5,16.6 L236.2,17.7 L239.1,18.7 L242.1,19.8 L245.3,20.8 L248.6,21.8 L252.2,22.7 L255.8,23.7 L259.7,24.5 L263.7,25.3 L265.5,25.8 L267.3,26.3 L269.0,26.8 L270.6,27.2 L272.1,27.7 L273.6,28.2 L275.0,28.7 L276.3,29.2 L277.6,29.7 L278.8,30.3 L279.9,30.8 L280.9,31.4 L281.9,32.0 L282.8,32.6 L283.7,33.2 L284.5,33.8 L285.2,34.4 L286.0,34.9 L286.7,35.5 L287.3,36.1 L287.9,36.8 L288.5,37.4 L289.5,36.6 L288.9,35.9 L288.3,35.2 L287.7,34.5 L287.0,33.8 L286.3,33.1 L285.5,32.5 L284.6,31.8 L283.7,31.2 L282.7,30.6 L281.7,30.0 L280.6,29.4 L279.5,28.8 L278.3,28.2 L277.0,27.6 L275.7,27.0 L274.3,26.4 L272.9,25.8 L271.3,25.1 L269.7,24.5 L268.0,23.9 L266.2,23.3 L264.3,22.7 L260.3,21.8 L256.5,20.9 L252.9,20.0 L249.4,19.1 L246.1,18.2 L243.0,17.2 L240.0,16.2 L237.2,15.1 L234.6,14.1 L232.2,12.9 L229.9,11.8 L227.8,10.6 L225.9,9.4 L224.2,8.2 L222.6,7.0 L221.2,5.8 L220.0,4.6 L218.9,3.5 L217.9,2.4 L217.1,1.3 L216.4,0.2 L215.8,-0.9 Z" fill="url(#barkCore)" opacity="0.98"/>
+    <path d="M214.0,0.0 L215.3,2.5 L217.2,5.0 L219.8,7.5 L223.1,9.8 L227.0,12.1 L231.6,14.2 L236.8,16.3 L242.6,18.4 L249.0,20.3 L256.2,22.2 L264.0,24.0 L267.6,25.2 L270.9,26.4 L273.9,27.5 L276.6,28.5 L279.1,29.6 L281.3,30.7 L283.3,31.8 L285.0,33.0 L286.6,34.3 L287.9,35.6 L289.0,37.0" fill="none" stroke="url(#veinEC)" stroke-width="1.25" stroke-linecap="round" filter="url(#glowSoft)" class="vPulse"/>
+</g>
+
+<!-- Heavy machined Doomsday gunmetal armor frame -->
+<polygon points="8,33 19,22 281,22 292,33 292,83 281,94 19,94 8,83" fill="url(#armorRim)" stroke="url(#armorCatch)" stroke-width="1"/>
+<polygon points="11.5,34.5 20.5,25.5 279.5,25.5 288.5,34.5 288.5,81.5 279.5,90.5 20.5,90.5 11.5,81.5" fill="#111a1d" stroke="#2c3a3e" stroke-width=".9"/>
+<polygon points="14,35.5 21.5,28 278.5,28 286,35.5 286,80.5 278.5,88 21.5,88 14,80.5" fill="url(#obsidianCore)" stroke="url(#innerEnergy)" stroke-width="1.25"/>
+
+<!-- Corner armor bracket cutouts & center locking notches -->
+<path d="M10,41 L10,33 L19,24 L27,24" fill="none" stroke="#6f8c93" stroke-width="1.15" opacity=".85"/>
+<path d="M290,41 L290,33 L281,24 L273,24" fill="none" stroke="#6f8c93" stroke-width="1.15" opacity=".85"/>
+<path d="M10,75 L10,83 L19,92 L27,92" fill="none" stroke="#6f8c93" stroke-width="1.15" opacity=".85"/>
+<path d="M290,75 L290,83 L281,92 L273,92" fill="none" stroke="#6f8c93" stroke-width="1.15" opacity=".85"/>
+<path d="M134.0,24 l4,3.5 h24 l4,-3.5 M134.0,92 l4,-3.5 h24 l4,3.5" fill="none" stroke="#4f656a" stroke-width="1"/>
+
+<!-- Front gripping root tips wrapping cleanly over top armor rim edge -->
+<g mask="url(#rootTopMask)">
+  <path d="M108,21 C98,27 86,30 76,32" fill="none" stroke="#06140f" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M112,21 C102,26 90,29 80,31" fill="none" stroke="#22d48f" stroke-width="1.1" opacity=".85" filter="url(#glowSoft)"/>
+</g>
+
+<!-- Clean unobstructed icon + vertical divider + sharp white/mint label -->
+<g filter="url(#glowSoft)">
+  <rect x="24" y="47" width="21" height="21" rx="5.8" fill="none" stroke="url(#innerEnergy)" stroke-width="1.9"/>
+  <circle cx="34.5" cy="57.5" r="4.8" fill="none" stroke="#c8fff0" stroke-width="1.8"/>
+  <circle cx="40.2" cy="51.8" r="1.15" fill="#bafce0"/>
+</g>
+<line x1="56" y1="44" x2="56" y2="72" stroke="#7fa79e" stroke-opacity=".35" stroke-width=".9"/>
+<path d="M274,47 l4,0 v22 l-4,0" fill="none" stroke="#3c5a57" stroke-opacity=".55" stroke-width=".9"/>
+<text x="66" y="59" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.4" letter-spacing="0.45" dominant-baseline="middle" fill="#9eb9b2">INSTAGRAM <tspan fill="#5c7d76">·</tspan> <tspan fill="#f0fff9" font-weight="600">@YOURSEXYBHAVYA</tspan></text>
 </svg>

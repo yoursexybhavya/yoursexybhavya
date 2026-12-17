@@ -15,7 +15,7 @@ class TestMultiverseTree(unittest.TestCase):
             raw = fh.read()
         root = ET.fromstring(raw)
         self.assertTrue(root.tag.endswith("svg"))
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 1040")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 905")
         self.assertEqual(root.attrib.get("width"), "100%")
         self.assertIn("background:transparent", root.attrib.get("style", ""))
         self.assertIn("<mask", raw.lower())
@@ -48,10 +48,10 @@ class TestMultiverseTree(unittest.TestCase):
         self.assertNotIn("PROTOCOL-DOOMSDAY", readme)
         idx_tree = readme.index("assets/multiverse-tree.svg")
         expected_contacts = [
-            ("contact-linkedin.svg", "0 0 276 128"),
-            ("contact-instagram.svg", "0 0 300 128"),
-            ("contact-email.svg", "0 0 420 128"),
-            ("contact-views.svg", "0 0 204 128"),
+            ("contact-linkedin.svg", "0 0 276 104"),
+            ("contact-instagram.svg", "0 0 300 104"),
+            ("contact-email.svg", "0 0 420 104"),
+            ("contact-views.svg", "0 0 204 104"),
         ]
         prev_idx = idx_tree
         for filename, expected_vb in expected_contacts:
