@@ -19,6 +19,9 @@ class TestMultiverseTree(unittest.TestCase):
         self.assertEqual(root.attrib.get("width"), "100%")
         self.assertIn("background:transparent", root.attrib.get("style", ""))
         self.assertIn("<mask", raw.lower())
+        for nerve_tok in ("g-nerve-br", "@keyframes rfl", "@keyframes brn", "@keyframes vpl"):
+            self.assertIn(nerve_tok, raw.lower())
+        self.assertNotIn("M596,158Q602,120", raw)
 
     def test_camo_safe_no_scripts_or_foreign_objects(self):
         with open(SVG_PATH, encoding="utf-8") as fh:
