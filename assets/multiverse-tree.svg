@@ -308,10 +308,12 @@
 </filter>
 
 <linearGradient id="x-root-light" gradientUnits="userSpaceOnUse" x1="138" y1="735" x2="1098" y2="1040"><stop stop-color="#34eb7e"/><stop offset=".34" stop-color="#009090"/><stop offset=".68" stop-color="#6b9fd1"/><stop offset="1" stop-color="#9d8df1"/></linearGradient>
-<linearGradient id="x-tip-1" gradientUnits="userSpaceOnUse" x1="138" y1="1015" x2="138" y2="1040"><stop stop-color="#34eb7e" stop-opacity=".18"/><stop offset=".48" stop-color="#34eb7e" stop-opacity=".58"/><stop offset="1" stop-color="#34eb7e" stop-opacity=".20"/></linearGradient>
-<linearGradient id="x-tip-2" gradientUnits="userSpaceOnUse" x1="426" y1="1015" x2="426" y2="1040"><stop stop-color="#009090" stop-opacity=".18"/><stop offset=".48" stop-color="#009090" stop-opacity=".58"/><stop offset="1" stop-color="#009090" stop-opacity=".20"/></linearGradient>
-<linearGradient id="x-tip-3" gradientUnits="userSpaceOnUse" x1="786" y1="1015" x2="786" y2="1040"><stop stop-color="#6b9fd1" stop-opacity=".18"/><stop offset=".48" stop-color="#6b9fd1" stop-opacity=".58"/><stop offset="1" stop-color="#6b9fd1" stop-opacity=".20"/></linearGradient>
-<linearGradient id="x-tip-4" gradientUnits="userSpaceOnUse" x1="1098" y1="1015" x2="1098" y2="1040"><stop stop-color="#9d8df1" stop-opacity=".18"/><stop offset=".48" stop-color="#9d8df1" stop-opacity=".58"/><stop offset="1" stop-color="#9d8df1" stop-opacity=".20"/></linearGradient>
+<linearGradient id="x-tip-1" gradientUnits="userSpaceOnUse" x1="138" y1="1010" x2="138" y2="1040"><stop stop-color="#34eb7e" stop-opacity=".18"/><stop offset=".48" stop-color="#34eb7e" stop-opacity=".58"/><stop offset="1" stop-color="#34eb7e" stop-opacity="0"/></linearGradient>
+<linearGradient id="x-tip-2" gradientUnits="userSpaceOnUse" x1="426" y1="1010" x2="426" y2="1040"><stop stop-color="#009090" stop-opacity=".18"/><stop offset=".48" stop-color="#009090" stop-opacity=".58"/><stop offset="1" stop-color="#009090" stop-opacity="0"/></linearGradient>
+<linearGradient id="x-tip-3" gradientUnits="userSpaceOnUse" x1="786" y1="1010" x2="786" y2="1040"><stop stop-color="#6b9fd1" stop-opacity=".18"/><stop offset=".48" stop-color="#6b9fd1" stop-opacity=".58"/><stop offset="1" stop-color="#6b9fd1" stop-opacity="0"/></linearGradient>
+<linearGradient id="x-tip-4" gradientUnits="userSpaceOnUse" x1="1098" y1="1010" x2="1098" y2="1040"><stop stop-color="#9d8df1" stop-opacity=".18"/><stop offset=".48" stop-color="#9d8df1" stop-opacity=".58"/><stop offset="1" stop-color="#9d8df1" stop-opacity="0"/></linearGradient>
+<linearGradient id="x-root-edgefade" gradientUnits="userSpaceOnUse" x1="0" y1="1010" x2="0" y2="1040"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#000000"/></linearGradient>
+<mask id="x-root-end-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="1040"><rect x="0" y="0" width="1200" height="1010" fill="#ffffff"/><rect x="0" y="1010" width="1200" height="30" fill="url(#x-root-edgefade)"/></mask>
 <filter id="x-root-glow" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.35" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 
@@ -473,7 +475,7 @@
 </g></g></g>
 <g clip-path="url(#cc)">
 <!-- Grown-in extensions are in absolute viewBox coordinates; parent artwork is translated +160. -->
-<g id="contact-root-extensions" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="contact-root-extensions" mask="url(#x-root-end-mask)" fill="none" stroke-linecap="round" stroke-linejoin="round">
   <!-- Dark bark: 5px core tapering through 3.2px to 1.8px at the anchors -->
   <g stroke="#010506">
     <path d="M576 708 C566 722 530 735 500 747 C482 774 451 786 434 811 C416 838 420 855 397 879 C383 894 371 902 359 911" stroke-width="5"/>

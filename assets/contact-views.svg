@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 148" width="100%" height="148" preserveAspectRatio="xMidYMid meet" role="img" aria-label="VIEWS · 216" style="display:block;isolation:isolate;background:transparent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 148" width="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="VIEWS · 216" style="display:block;isolation:isolate;background:transparent">
 <defs><linearGradient id="views-border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d8df1"/><stop offset="1" stop-color="#34eb7e"/></linearGradient>
 <linearGradient id="views-rail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9d8df1" stop-opacity=".36"/><stop offset=".5" stop-color="#34eb7e" stop-opacity=".8"/><stop offset="1" stop-color="#34eb7e" stop-opacity=".35"/></linearGradient>
 <radialGradient id="views-aura"><stop stop-color="#9d8df1" stop-opacity=".20"/><stop offset="1" stop-color="#9d8df1" stop-opacity="0"/></radialGradient>
 <linearGradient id="views-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#243137" stop-opacity=".78"/><stop offset="1" stop-color="#11191f" stop-opacity=".78"/></linearGradient>
-<filter id="views-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter></defs>
+<filter id="views-glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3.3"/></filter>
+<linearGradient id="views-tendril-fade" gradientUnits="userSpaceOnUse" x1="102" y1="0" x2="102" y2="30"><stop offset="0%" stop-color="#9d8df1" stop-opacity="0"/><stop offset="55%" stop-color="#9d8df1" stop-opacity=".85"/><stop offset="100%" stop-color="#9d8df1" stop-opacity="1"/></linearGradient></defs>
 <style><![CDATA[
 .railglow{animation:railPulse 4.8s ease-in-out infinite} .glassGlow{animation:glassPulse 6s ease-in-out infinite}
 @keyframes railPulse{0%,100%{opacity:.48}50%{opacity:1}} @keyframes glassPulse{0%,100%{opacity:.54}50%{opacity:.88}}
@@ -11,8 +12,8 @@
 ]]></style>
 <ellipse cx="102" cy="83" rx="89.76" ry="53" fill="url(#views-aura)" opacity=".6"/>
 <!-- One flowing central root tendril and a single asymmetrical side-shoot; no umbrella loops -->
-<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-rail)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-rail)" stroke-width="4.5" opacity=".32" filter="url(#views-glow)"/>
+<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-tendril-fade)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 0 C108 13 97 27 104 39 C107 45 103 49 102 52.5" fill="none" stroke="url(#views-tendril-fade)" stroke-width="4.5" opacity=".32" filter="url(#views-glow)"/>
 <path d="M101 18 C90 23 85 31 77 37 C72 41 70 45 68 48" fill="none" stroke="url(#views-rail)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".78"/>
 <!-- curved bottom cosmic filaments -->
 <g fill="none" stroke="url(#views-rail)" stroke-linecap="round" stroke-linejoin="round" opacity=".78">
