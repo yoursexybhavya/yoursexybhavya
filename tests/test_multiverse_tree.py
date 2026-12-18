@@ -3,67 +3,65 @@ import re
 import unittest
 import xml.etree.ElementTree as ET
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-SVG_PATH = os.path.join(ROOT, "assets", "multiverse-obsidian-master.svg")
-README_PATH = os.path.join(ROOT, "README.md")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ASSETS = os.path.join(ROOT, "assets")
+README = os.path.join(ROOT, "README.md")
+
+SHARD_SPECS = [
+    ("shard1-linkedin.svg", "0 0 276 205", "LINKEDIN", "BHAVYA JANGID", "linkedin.com/in/bhavya-jangid-329371362"),
+    ("shard2-instagram.svg", "276 0 300 205", "INSTAGRAM", "@YOURSEXYBHAVYA", "instagram.com/yoursexybhavya"),
+    ("shard3-email.svg", "576 0 420 205", "EMAIL", "KRISHNAJANGID6781@GMAIL.COM", "mailto:Krishnajangid6781@gmail.com"),
+    ("shard4-views.svg", "996 0 204 205", "VIEWS", "216", "hits.sh/github.com/yoursexybhavya"),
+]
 
 
-class TestMultiverseTree(unittest.TestCase):
-    def test_valid_svg_and_dimensions(self):
-        self.assertTrue(os.path.exists(SVG_PATH))
-        with open(SVG_PATH, encoding="utf-8") as fh:
-            raw = fh.read()
-        root = ET.fromstring(raw)
-        self.assertTrue(root.tag.endswith("svg"))
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 1100")
-        self.assertEqual(root.attrib.get("width"), "100%")
-        self.assertIn("background:transparent", root.attrib.get("style", ""))
-        self.assertIn("<mask", raw.lower())
-        for nerve_tok in ("g-nerve-br", "@keyframes rfl", "@keyframes brn", "@keyframes vpl"):
-            self.assertIn(nerve_tok, raw.lower())
-        self.assertNotIn("M596,158Q602,120", raw)
+class TestMultiverseProfile(unittest.TestCase):
+    def test_tree_svg_valid_and_seamless(self):
+        tree_path = os.path.join(ASSETS, "multiverse-tree.svg")
+        self.assertTrue(os.path.exists(tree_path))
+        content = open(tree_path, encoding="utf-8").read()
+        root = ET.fromstring(content)
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 875")
+        self.assertIn('id="fv"', content)
+        self.assertIn('stop-opacity="0"', content)
+        # Ensure tree SVG does not contain any contact hrefs or blunt chopstick overlays
+        self.assertNotIn("instagram.com", content)
+        self.assertNotIn('id="tree-root-alpha"', content)
 
-    def test_camo_safe_no_scripts_or_foreign_objects(self):
-        with open(SVG_PATH, encoding="utf-8") as fh:
-            raw = fh.read().lower()
-        self.assertNotIn("<script", raw)
-        self.assertNotIn("<foreignobject", raw)
-        self.assertNotIn("javascript:", raw)
+    def test_master_shards_and_slices_valid(self):
+        master_path = os.path.join(ASSETS, "multiverse-shards-master.svg")
+        self.assertTrue(os.path.exists(master_path))
+        master_xml = open(master_path, encoding="utf-8").read()
+        root = ET.fromstring(master_xml)
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 205")
 
-    def test_reference_palette_no_orange(self):
-        with open(SVG_PATH, encoding="utf-8") as fh:
-            raw = fh.read().lower()
-        # Confirm strictly no orange/gold hues from the rejected collector card
-        for forbidden in ("#b07d37", "#fbbf24", "#f4641b", "#f9a41a", "#d24c29", "#d0a775", "#a27a4f"):
-            self.assertNotIn(forbidden, raw)
-        for required in ("#007830", "#004860", "#007878", "#009090", "#d4f8a7", "#baf6c3", "#7e76c4", "#c7b8f5"):
-            self.assertIn(required, raw)
+        for fname, expected_vb, label, value, _ in SHARD_SPECS:
+            p = os.path.join(ASSETS, fname)
+            self.assertTrue(os.path.exists(p), f"Missing {fname}")
+            raw = open(p, encoding="utf-8").read()
+            sroot = ET.fromstring(raw)
+            self.assertEqual(sroot.attrib.get("viewBox"), expected_vb)
+            self.assertIsNone(sroot.attrib.get("height"))
+            self.assertIn(label, raw)
+            self.assertIn(value, raw)
 
-    def test_readme_uses_zero_seam_flush_obsidian_columns(self):
-        with open(README_PATH, encoding="utf-8") as fh:
-            readme = fh.read()
-        self.assertNotIn("assets/multiverse-collector.svg", readme)
-        self.assertNotIn("label=VIEWS", readme)
-        self.assertNotIn("PROTOCOL-DOOMSDAY", readme)
-        expected_cols = [
-            ("col1-linkedin.svg", "0 0 300 1100"),
-            ("col2-instagram.svg", "300 0 300 1100"),
-            ("col3-email.svg", "600 0 300 1100"),
-            ("col4-views.svg", "900 0 300 1100"),
-        ]
-        prev_idx = -1
-        for filename, expected_vb in expected_cols:
-            svg_file = os.path.join(ROOT, "assets", filename)
-            self.assertTrue(os.path.exists(svg_file), f"Missing {filename}")
-            with open(svg_file, encoding="utf-8") as sf:
-                raw = sf.read()
-            root = ET.fromstring(raw)
-            self.assertEqual(root.attrib.get("viewBox"), expected_vb)
-            self.assertIsNone(root.attrib.get("height"))
-            self.assertNotIn("<script", raw.lower())
-            idx = readme.index(f"assets/{filename}")
-            self.assertGreater(idx, prev_idx)
-            prev_idx = idx
+    def test_readme_hitbox_isolation_and_row_widths(self):
+        readme = open(README, encoding="utf-8").read()
+        # Multiverse tree must not be wrapped inside any social link
+        self.assertRegex(
+            readme,
+            r'<p align="center">\s*<img src="https://raw\.githubusercontent\.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-tree\.svg" width="100%" alt="Multiverse Tree" /><br />',
+        )
+        # No social anchor wraps multiverse-tree.svg
+        self.assertNotRegex(readme, r'<a[^>]*>[^<]*multiverse-tree\.svg')
+        # Shard widths sum cleanly without col1..4 leftovers
+        self.assertNotIn("col1-linkedin.svg", readme)
+        for fname, _, _, _, href in SHARD_SPECS:
+            self.assertIn(fname, readme)
+            self.assertIn(href, readme)
+        widths = [float(w) for w in re.findall(r'shard\d-[^"]+" width="([\d.]+)%"', readme)]
+        self.assertEqual(widths, [23.0, 25.0, 35.0, 16.9])
+        self.assertAlmostEqual(sum(widths), 99.9, places=2)
 
 
 if __name__ == "__main__":
