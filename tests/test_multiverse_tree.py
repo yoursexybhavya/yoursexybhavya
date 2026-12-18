@@ -22,7 +22,7 @@ class TestMultiverseProfile(unittest.TestCase):
         with open(tree_path, encoding="utf-8") as f:
             content = f.read()
         root = ET.fromstring(content)
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 840")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 885")
         self.assertIn('id="v13-root-bridge"', content)
         self.assertIn('stop-opacity="0"', content)
         self.assertNotIn("instagram.com", content)
@@ -47,12 +47,12 @@ class TestMultiverseProfile(unittest.TestCase):
             self.assertIn(label, raw)
             self.assertIn(value, raw)
 
-    def test_readme_hitbox_isolation_and_row_widths(self):
+    def test_readme_hitbox_isolation_and_zero_gap_layout(self):
         with open(README, encoding="utf-8") as f:
             readme = f.read()
         self.assertRegex(
             readme,
-            r'<p align="center">\s*<img src="https://raw\.githubusercontent\.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-tree\.svg" width="100%" alt="Multiverse Tree" /><br />',
+            r'<p align="center"><img align="left" src="https://raw\.githubusercontent\.com/yoursexybhavya/yoursexybhavya/main/assets/multiverse-tree\.svg" width="100%" alt="Multiverse Tree" /><a ',
         )
         self.assertNotRegex(readme, r'<a[^>]*>[^<]*multiverse-tree\.svg')
         self.assertNotIn("col1-linkedin.svg", readme)
@@ -60,8 +60,8 @@ class TestMultiverseProfile(unittest.TestCase):
             self.assertIn(fname, readme)
             self.assertIn(href, readme)
         widths = [float(w) for w in re.findall(r'shard\d-[^"]+" width="([\d.]+)%"', readme)]
-        self.assertEqual(widths, [23.0, 25.0, 35.0, 16.9])
-        self.assertAlmostEqual(sum(widths), 99.9, places=2)
+        self.assertEqual(widths, [23.0, 25.0, 35.0, 16.95])
+        self.assertAlmostEqual(sum(widths), 99.95, places=2)
 
 
 if __name__ == "__main__":
