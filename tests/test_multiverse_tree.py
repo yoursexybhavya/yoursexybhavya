@@ -22,8 +22,9 @@ class TestMultiverseProfile(unittest.TestCase):
         with open(tree_path, encoding="utf-8") as f:
             content = f.read()
         root = ET.fromstring(content)
-        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 885")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 1200 895")
         self.assertIn('id="v13-root-bridge"', content)
+        self.assertIn('id="v22FadeCap"', content)
         self.assertIn('stop-opacity="0"', content)
         self.assertNotIn("instagram.com", content)
         self.assertNotIn('id="tree-root-alpha"', content)
