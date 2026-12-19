@@ -17,14 +17,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/sec-terminal.svg" width="100%" alt="Terminal" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/bhavya-terminal.svg" width="100%" alt="Animated macOS Terminal" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/yoursexybhavya/yoursexybhavya/main/assets/sec-projects.svg" width="100%" alt="Projects" />
 </p>
 
