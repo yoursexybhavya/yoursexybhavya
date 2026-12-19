@@ -19,4 +19,12 @@
   <text x="24" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#9ca3af">wayfinding system engineered for students &amp; faculty.</text>
   <rect x="24" y="128" width="94" height="22" rx="5" fill="#0d1f12" stroke="#1D761C" stroke-opacity="0.8" stroke-width="1"/><text x="71.0" y="142.5" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#86efac">TypeScript</text><rect x="126" y="128" width="71" height="22" rx="5" fill="#0d1f12" stroke="#1D761C" stroke-opacity="0.8" stroke-width="1"/><text x="161.6" y="142.5" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#86efac">Next.js</text><rect x="205" y="128" width="94" height="22" rx="5" fill="#0d1f12" stroke="#1D761C" stroke-opacity="0.8" stroke-width="1"/><text x="252.0" y="142.5" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#86efac">Full-Stack</text>
   <text x="406" y="143" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="700" fill="#4ade80">REPO →</text>
+
+<g id="christmas-card-addon">
+  <path d="M6,14 C10,5 22,3 38,4 L24,8 L10,16 Z" fill="#d8fff7" opacity=".32"/>
+  <path d="M424,14 C420,5 408,3 392,4 L406,8 L420,16 Z" fill="#d8fff7" opacity=".32"/>
+  <circle cx="412" cy="14" r="2.3" fill="#ef4444" opacity=".88"/>
+  <circle cx="406" cy="11" r="1.7" fill="#fbbf24" opacity=".88"/>
+  <path d="M398,160 V166 M395,163 H401 M396,161 L400,165 M400,161 L396,165" stroke="#d8fff7" stroke-width=".65" stroke-linecap="round" opacity=".45"/>
+</g>
 </svg>

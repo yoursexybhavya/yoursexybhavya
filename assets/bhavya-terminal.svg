@@ -179,4 +179,20 @@
       </text>
     </g>
   </g>
+
+<g id="christmas-terminal-addon">
+  <path d="M12,10 C32,2 64,2 88,6 L58,10 L26,12 Z" fill="#d8fff7" opacity=".26"/>
+  <path d="M792,6 C818,2 848,2 868,10 L852,12 L818,10 Z" fill="#d8fff7" opacity=".26"/>
+  <g transform="translate(718,23) scale(0.86)">
+    <path d="M-12,0 C-7,-5 -1,-4 2,0 C-2,4 -7,5 -12,0 Z M4,0 C9,-5 15,-4 18,0 C14,4 9,5 4,0 Z" fill="#15803d" stroke="#4ade80" stroke-width=".6"/>
+    <circle cx="3" cy="0" r="2.4" fill="#ef4444"/>
+    <circle cx="-1" cy="2.6" r="1.8" fill="#fbbf24"/>
+    <circle cx="7" cy="2.6" r="1.8" fill="#ef4444"/>
+  </g>
+  <g opacity=".42" stroke="#e6fffb" stroke-width=".7" stroke-linecap="round">
+    <path d="M846,66 V72 M843,69 H849 M844,67 L848,71 M848,67 L844,71"/>
+    <path d="M858,148 V154 M855,151 H861 M856,149 L860,153 M860,149 L856,153"/>
+    <path d="M838,342 V348 M835,345 H841 M836,343 L840,347 M840,343 L836,347"/>
+  </g>
+</g>
 </svg>

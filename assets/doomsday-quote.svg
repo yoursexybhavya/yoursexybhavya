@@ -16,4 +16,14 @@
     <tspan x="440" dy="0">&quot;Code is like humor. When you have to explain it, it&#x27;s bad.&quot;</tspan>
   </text>
   <text x="842" y="78" text-anchor="end" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="13.5" font-weight="600" fill="#B07D37">— Cory House</text>
+
+<g id="christmas-quote-addon">
+  <path d="M8,14 C14,4 28,3 48,4 L30,8 L12,16 Z" fill="#d8fff7" opacity=".30"/>
+  <path d="M872,14 C866,4 852,3 832,4 L850,8 L868,16 Z" fill="#d8fff7" opacity=".30"/>
+  <g transform="translate(856,16)">
+    <circle cx="0" cy="0" r="2.4" fill="#ef4444"/>
+    <circle cx="-6" cy="-2" r="1.8" fill="#4ade80"/>
+    <circle cx="-4" cy="4" r="1.6" fill="#fbbf24"/>
+  </g>
+</g>
 </svg>

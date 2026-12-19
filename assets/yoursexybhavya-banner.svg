@@ -1,4 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 208" width="100%" role="img" aria-label="YOURSEXYBHAVYA animated MARVEL-style pixel-grid banner">
+<defs id="christmas-banner-defs">
+  <style type="text/css">
+    @keyframes cb-snow{0%{transform:translateY(-6px);opacity:0}18%{opacity:.65}80%{opacity:.50}100%{transform:translateY(22px);opacity:0}}
+    @keyframes cb-twinkle{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+    .cb-flake{animation:cb-snow 7.5s linear infinite;transform-box:fill-box;transform-origin:center}
+    .cb-glint{animation:cb-twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  </style>
+  <linearGradient id="cb-frost-top" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#e8fff9" stop-opacity=".75"/>
+    <stop offset="45%" stop-color="#86efac" stop-opacity=".35"/>
+    <stop offset="100%" stop-color="#1D761C" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="cb-ribbon-gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#fbbf24" stop-opacity=".85"/>
+    <stop offset="50%" stop-color="#ef4444" stop-opacity=".85"/>
+    <stop offset="82%" stop-color="#4ade80" stop-opacity=".85"/>
+    <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+
 <defs>
   <clipPath id="frame-clip"><rect x="0" y="0" width="960" height="208" rx="10" ry="10"/></clipPath>
   <pattern id="grid-slots" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="0.5" y="0.5" width="7" height="7" rx="1" fill="#0b140c"/></pattern>
@@ -3297,5 +3318,19 @@ rect.w:hover,rect.w:active{fill:#B07D37;scale:1.25}
 <rect class="r v3 d143" x="944.5" y="200.5" width="7" height="7" rx="1"/>
 <rect class="r v2 d144" x="952.5" y="200.5" width="7" height="7" rx="1"/>
   </g>
+</g>
+
+<g id="christmas-banner-addon" clip-path="url(#frame-clip)">
+  <path d="M0,0 H960 V5 Q920,12 872,5 T760,4 T630,6 T480,4 T330,6 T190,4 T88,6 Q42,12 0,6 Z" fill="url(#cb-frost-top)" opacity=".72"/>
+  <path d="M24,2.5 H936" stroke="url(#cb-ribbon-gold)" stroke-width="1.4" opacity=".68"/>
+  <g transform="translate(14,14)">
+    <path d="M0,0 C8,-2 16,2 20,9 C11,11 4,7 0,0 Z M0,0 C-2,9 3,17 10,20 C12,12 7,5 0,0 Z" fill="#15803d" stroke="#86efac" stroke-width=".6"/>
+    <circle cx="3" cy="3" r="2.6" fill="#ef4444" class="cb-glint"/><circle cx="7" cy="2" r="2.2" fill="#fbbf24"/>
+  </g>
+  <g transform="translate(946,14) scale(-1,1)">
+    <path d="M0,0 C8,-2 16,2 20,9 C11,11 4,7 0,0 Z M0,0 C-2,9 3,17 10,20 C12,12 7,5 0,0 Z" fill="#15803d" stroke="#86efac" stroke-width=".6"/>
+    <circle cx="3" cy="3" r="2.6" fill="#ef4444" class="cb-glint" style="animation-delay:-1.2s"/><circle cx="7" cy="2" r="2.2" fill="#fbbf24"/>
+  </g>
+<g transform="translate(28,18)"><g class="cb-flake" style="animation-delay:0.0s"><path d="M0,-2.2 V2.2 M-2.2,0 H2.2 M-1.54,-1.54 L1.54,1.54 M1.54,-1.54 L-1.54,1.54" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(88,14)"><g class="cb-flake" style="animation-delay:-1.3s"><path d="M0,-1.6 V1.6 M-1.6,0 H1.6 M-1.12,-1.12 L1.12,1.12 M1.12,-1.12 L-1.12,1.12" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(176,12)"><g class="cb-flake" style="animation-delay:-2.5s"><path d="M0,-1.8 V1.8 M-1.8,0 H1.8 M-1.26,-1.26 L1.26,1.26 M1.26,-1.26 L-1.26,1.26" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(312,14)"><g class="cb-flake" style="animation-delay:-0.7s"><path d="M0,-1.5 V1.5 M-1.5,0 H1.5 M-1.05,-1.05 L1.05,1.05 M1.05,-1.05 L-1.05,1.05" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(478,11)"><g class="cb-flake" style="animation-delay:-3.1s"><path d="M0,-1.8 V1.8 M-1.8,0 H1.8 M-1.26,-1.26 L1.26,1.26 M1.26,-1.26 L-1.26,1.26" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(648,13)"><g class="cb-flake" style="animation-delay:-1.9s"><path d="M0,-1.6 V1.6 M-1.6,0 H1.6 M-1.12,-1.12 L1.12,1.12 M1.12,-1.12 L-1.12,1.12" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(788,12)"><g class="cb-flake" style="animation-delay:-4.2s"><path d="M0,-1.9 V1.9 M-1.9,0 H1.9 M-1.33,-1.33 L1.33,1.33 M1.33,-1.33 L-1.33,1.33" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(892,15)"><g class="cb-flake" style="animation-delay:-2.8s"><path d="M0,-1.7 V1.7 M-1.7,0 H1.7 M-1.19,-1.19 L1.19,1.19 M1.19,-1.19 L-1.19,1.19" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(938,22)"><g class="cb-flake" style="animation-delay:-5.0s"><path d="M0,-2.1 V2.1 M-2.1,0 H2.1 M-1.47,-1.47 L1.47,1.47 M1.47,-1.47 L-1.47,1.47" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(22,165)"><g class="cb-flake" style="animation-delay:-1.1s"><path d="M0,-1.9 V1.9 M-1.9,0 H1.9 M-1.33,-1.33 L1.33,1.33 M1.33,-1.33 L-1.33,1.33" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g><g transform="translate(940,168)"><g class="cb-flake" style="animation-delay:-3.7s"><path d="M0,-1.8 V1.8 M-1.8,0 H1.8 M-1.26,-1.26 L1.26,1.26 M1.26,-1.26 L-1.26,1.26" stroke="#e6fffb" stroke-width=".75" stroke-linecap="round"/></g></g>
 </g>
 </svg>

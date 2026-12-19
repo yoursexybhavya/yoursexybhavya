@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI_%26_ML-1D761C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=050606" alt="AI and ML" />&nbsp;<img src="https://img.shields.io/badge/Full--Stack-14532D?style=for-the-badge&logo=vercel&logoColor=4ADE80&labelColor=050606" alt="Full-Stack" />&nbsp;<img src="https://img.shields.io/badge/Systems-585855?style=for-the-badge&logo=rust&logoColor=white&labelColor=050606" alt="Systems" />&nbsp;<img src="https://img.shields.io/badge/Open_Source-B07D37?style=for-the-badge&logo=github&logoColor=white&labelColor=050606" alt="Open Source" />
+  <img src="https://img.shields.io/badge/AI_%26_ML-7F1D1D?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=050606" alt="AI and ML" />&nbsp;<img src="https://img.shields.io/badge/Full--Stack-14532D?style=for-the-badge&logo=vercel&logoColor=4ADE80&labelColor=050606" alt="Full-Stack" />&nbsp;<img src="https://img.shields.io/badge/Systems-991B1B?style=for-the-badge&logo=rust&logoColor=white&labelColor=050606" alt="Systems" />&nbsp;<img src="https://img.shields.io/badge/Open_Source-B07D37?style=for-the-badge&logo=github&logoColor=white&labelColor=050606" alt="Open Source" />
 </p>
 
 <p align="center">
@@ -77,5 +77,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050606,45:152416,80:1D761C,100:4ADE80&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050606,35:0f2918,65:7f1d1d,85:1D761C,100:86efac&height=120&section=footer" width="100%" alt="Footer" />
 </p>
